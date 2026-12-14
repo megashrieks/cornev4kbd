@@ -1,0 +1,139 @@
+KEYBOARD-REVERSIBLE - REV A
+==========================
+
+This is a separate 21-key, two-layer, 1.6 mm carrier PCB. The original
+"keyboard" project is unchanged. One identical bare board can be assembled
+as either half; do not mirror individual fabrication layers.
+
+ASSEMBLY VARIANTS
+
+Left half:
+  Keys and nice!nano on the FRONT (F) face.
+  Hotswap sockets and diodes on the BACK (B) face.
+  Use only the two controller header rows outlined on F.SilkS.
+
+Right half:
+  Keys and nice!nano on the BACK (B) face.
+  Hotswap sockets and diodes on the FRONT (F) face.
+  Use only the two controller header rows outlined on B.SilkS.
+
+Choose the variant before soldering. Fit ONE socket and ONE diode per key,
+and ONE nice!nano per board. Never populate both controller header pairs.
+Keep the alternative header holes empty and unsoldered.
+
+The nice!nano component side faces AWAY from the carrier. Its USB end
+points toward the USB marking. The unused inner header row must not touch
+underside conductors or components on the installed module.
+
+Align each diode's cathode stripe with the short printed bar beside its
+pad. Pin 1 is the cathode/row side; pin 2 is the anode/switch side. Front
+and back cathode positions are intentionally mirrored. Fit the diodes on
+the socket face, NOT underneath the switch housings on the key face.
+
+No selection solder jumpers are needed. The alternative contacts are
+connected by real routed copper and through vias; repeated pad numbers
+alone are not being treated as internal electrical connections.
+
+PARTS PER ASSEMBLED HALF
+
+21 x Kailh Choc V2 CPG135301D03 (the exact switch drawing reviewed).
+21 x Kailh CPG135001S30 low-profile hotswap socket.
+21 x Semtech 1N4148W, SOD-123. Do not substitute SOD-323 without redesign.
+ 1 x nice!nano v2.
+ 2 x Mill-Max 315-43-112-41-003000, 12-position socket strip.
+24 x compatible ROUND mating contacts, diameter 0.381-0.559 mm.
+ 5 x M2 mounting positions; choose standoff height for the actual case.
+
+The mating contact part and seating height have not been selected.
+Ordinary 0.64 mm square header pins are NOT compatible with the specified
+Mill-Max socket. Its 2.413 mm nominal above-board height alone does not
+establish the finished module underside clearance.
+
+POWER AND FIRMWARE
+
+This carrier connects only the switch matrix. Each nice!nano receives
+power directly through its own USB or suitable module battery connection.
+There is no carrier battery connector, reset switch, power switch, TRRS
+connector, display, or LED power circuit.
+
+The carrier does not connect the nice!nano supply pins to matrix nets.
+The label "21" is a GPIO alias; "3.3V" is a different physical pin.
+Do not substitute a 5 V Pro Micro on the assumption that this documentation
+covers it. This project targets nice!nano v2 and wireless split firmware.
+
+Signal       Module pad   Alternate pad   Pro Micro alias   Nordic GPIO
+Row 0             7            107               4             P0.22
+Row 1             8            108               5             P0.24
+Row 2             9            109               6             P1.00
+Row 3            10            110               7             P0.11
+Column 0         15            115              14             P1.11
+Column 1         20            120              21             P0.31
+Column 2         19            119              20             P0.29
+Column 3         18            118              19             P0.02
+Column 4         17            117              18             P1.15
+Column 5         16            116              15             P1.13
+
+Diode direction: COL2ROW. The physical matrix has six columns and four
+rows. Rows 0-2 have all six columns; Row 3 has Columns 3, 4, and 5 only.
+SW1-SW3 are Column 0; each successive group of three main keys adds one
+column. SW19-SW21 are the three thumb keys.
+
+Both assembly variants use these same electrical GPIO assignments.
+Configure the logical layout transform and split handedness separately
+for left and right. Stock Corne firmware is not guaranteed to match this
+pin assignment or thumb-row arrangement. No firmware is supplied here.
+
+MECHANICAL AND FABRICATION NOTES
+
+Switch centres, thumb angles, and all five mounting centres were retained
+from the original board. Some outline steps were expanded by up to 0.8 mm
+to clear mirrored socket lands. This is not a stock Corne case outline.
+
+H1: (85.75, 47.50) mm
+H2: (85.75, 66.75) mm
+H3: (183.75, 68.00) mm - below and outside the controller body envelope
+H4: (145.50, 83.00) mm
+H5: (182.25, 85.50) mm
+
+All five holes are 2.2 mm NPTH. Maximum hardware outside diameter is
+4.4 mm, with a 5.0 mm two-sided copper keepout. This does not permit larger
+washers. Use hardware that clears the keys at full travel; do not assume
+a tall screw head will fit under a keycap skirt.
+
+Fabricate at 1.6 mm thickness. Preserve the non-plated 1.5 x 2.0 mm fixing
+slots and the non-plated switch/socket holes. Do not convert them to plated
+holes or merge NPTH and PTH specifications indiscriminately.
+
+The reversible socket pin-1 lands have one chamfered corner to clear the
+opposite socket hole. This deliberately adapts the manufacturer's square
+land envelope. Fit only the socket corresponding to the chosen underside.
+
+This is a source KiCad project, not a released manufacturing package.
+Do not order assembly of both faces from an unqualified automatic BOM.
+One pair of keyboards needs two boards, 42 switches/sockets/diodes, and
+two controllers. An MOQ of five identical boards yields two pairs and one
+spare bare board.
+
+DIMENSIONAL EVIDENCE AND REMAINING QUALIFICATIONS
+
+See component-verification.csv for measured dimensions, source URLs,
+and the distinction between manufacturer drawings and corroborated
+community header geometry.
+
+The Kailh switch/socket drawings and the diode package drawing were
+reviewed. Controller header spacing is corroborated, but a manufacturer
+dimensioned nice!nano XY outline and full underside stack were not found.
+The 23 x 38 mm controller courtyard is a conservative engineering envelope,
+not a manufacturer-certified body drawing.
+
+Before treating this as production-ready:
+  - Confirm actual nice!nano/socket/mating-pin seating and underside clearance.
+  - Confirm the chosen Choc V2 MX-stem keycaps, thumb skirts, full travel,
+    plate, case, and mounting hardware together.
+  - Assess antenna clearance with the actual module, battery, and enclosure.
+    There is no ground plane, but signal traces and other metal still matter.
+  - Confirm socket solderability and mechanical fit on a physical prototype.
+
+Do not put a battery against exposed pins or solder joints. Solder mask is
+not a puncture barrier. No physical fit, RF, or assembled prototype result
+is claimed by this project.

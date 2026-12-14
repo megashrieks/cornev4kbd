@@ -1,0 +1,128 @@
+(footprint "Diode_SOD-123_Reversible"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "SOD-123 diode with pads on both F.Cu and B.Cu for reversible PCB designs")
+  (tags "diode SOD-123 reversible")
+  (duplicate_pad_numbers_are_jumpers yes)
+
+  (property "Reference" "REF**" (at 0 -1.27 0)
+    (layer "F.SilkS")
+    (uuid "065c7686-8de3-4f4c-b18b-3b7d32bec0cd")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "Diode_SOD-123_Reversible" (at 0 1.27 0)
+    (layer "F.Fab")
+    (uuid "7fbdb207-e096-412b-8906-decb2e2860eb")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "95f155ce-79ce-4656-bbc6-72acbc1f46d4")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -2.5 -1)
+    (end 2.5 1)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "76c1b92b-7b2a-4d93-8c8f-b52794818191")
+  )
+
+  (fp_rect
+    (start -2.2 -0.85)
+    (end 2.2 0.85)
+    (stroke (width 0.12) (type default))
+    (fill none)
+    (layer "F.SilkS")
+    (uuid "d36570ab-1210-4914-b6bc-53c76f8a8b11")
+  )
+
+  (fp_line (start -0.75 0) (end -0.35 0) (stroke (width 0.15) (type solid)) (layer "F.SilkS") (uuid "a1000001-0000-0000-0000-000000000001"))
+  (fp_line (start -0.35 0) (end -0.35 -0.55) (stroke (width 0.15) (type solid)) (layer "F.SilkS") (uuid "a1000001-0000-0000-0000-000000000002"))
+  (fp_line (start -0.35 0) (end -0.35 0.55) (stroke (width 0.15) (type solid)) (layer "F.SilkS") (uuid "a1000001-0000-0000-0000-000000000003"))
+  (fp_line (start -0.35 0) (end 0.25 -0.4) (stroke (width 0.15) (type solid)) (layer "F.SilkS") (uuid "a1000001-0000-0000-0000-000000000004"))
+  (fp_line (start 0.25 -0.4) (end 0.25 0.4) (stroke (width 0.15) (type solid)) (layer "F.SilkS") (uuid "a1000001-0000-0000-0000-000000000005"))
+  (fp_line (start 0.25 0.4) (end -0.35 0) (stroke (width 0.15) (type solid)) (layer "F.SilkS") (uuid "a1000001-0000-0000-0000-000000000006"))
+  (fp_line (start 0.25 0) (end 0.75 0) (stroke (width 0.15) (type solid)) (layer "F.SilkS") (uuid "a1000001-0000-0000-0000-000000000007"))
+
+  (fp_rect
+    (start -2.2 -0.85)
+    (end 2.2 0.85)
+    (stroke (width 0.12) (type default))
+    (fill none)
+    (layer "B.SilkS")
+    (uuid "b2000001-0000-0000-0000-000000000001")
+  )
+
+  (fp_line (start 0.75 0) (end 0.35 0) (stroke (width 0.15) (type solid)) (layer "B.SilkS") (uuid "b2000001-0000-0000-0000-000000000002"))
+  (fp_line (start 0.35 0) (end 0.35 -0.55) (stroke (width 0.15) (type solid)) (layer "B.SilkS") (uuid "b2000001-0000-0000-0000-000000000003"))
+  (fp_line (start 0.35 0) (end 0.35 0.55) (stroke (width 0.15) (type solid)) (layer "B.SilkS") (uuid "b2000001-0000-0000-0000-000000000004"))
+  (fp_line (start 0.35 0) (end -0.25 -0.4) (stroke (width 0.15) (type solid)) (layer "B.SilkS") (uuid "b2000001-0000-0000-0000-000000000005"))
+  (fp_line (start -0.25 -0.4) (end -0.25 0.4) (stroke (width 0.15) (type solid)) (layer "B.SilkS") (uuid "b2000001-0000-0000-0000-000000000006"))
+  (fp_line (start -0.25 0.4) (end 0.35 0) (stroke (width 0.15) (type solid)) (layer "B.SilkS") (uuid "b2000001-0000-0000-0000-000000000007"))
+  (fp_line (start -0.25 0) (end -0.75 0) (stroke (width 0.15) (type solid)) (layer "B.SilkS") (uuid "b2000001-0000-0000-0000-000000000008"))
+
+  (fp_rect
+    (start -1.75 -0.75)
+    (end 1.75 0.75)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "d00739fe-3616-43c0-81c3-88446e6d84c9")
+  )
+
+  (fp_rect
+    (start -2.5 -1)
+    (end 2.5 1)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "B.CrtYd")
+    (uuid "c3000001-0000-0000-0000-000000000001")
+  )
+
+  (fp_rect
+    (start -1.75 -0.75)
+    (end 1.75 0.75)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "B.Fab")
+    (uuid "c3000001-0000-0000-0000-000000000002")
+  )
+
+  (pad "1" smd roundrect
+    (at -1.65 0)
+    (size 0.9 1.2)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "f01de20e-2179-49d6-9db3-5651b57a7213")
+  )
+
+  (pad "2" smd roundrect
+    (at 1.65 0)
+    (size 0.9 1.2)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "4bf9ee61-25a2-41a2-9b72-71bedb48c369")
+  )
+
+  (pad "1" smd roundrect
+    (at 1.65 0)
+    (size 0.9 1.2)
+    (layers "B.Cu" "B.Paste" "B.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "2591a634-dcee-4e59-a3ae-f41d3eb7f38d")
+  )
+
+  (pad "2" smd roundrect
+    (at -1.65 0)
+    (size 0.9 1.2)
+    (layers "B.Cu" "B.Paste" "B.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "edc071b2-3f70-4c09-8795-19d6982a20a1")
+  )
+
+)
