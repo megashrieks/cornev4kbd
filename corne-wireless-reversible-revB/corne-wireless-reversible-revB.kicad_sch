@@ -1,0 +1,6367 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ed3a1334-50b0-50c6-96df-570256e9f614")
+	(paper "A2")
+	(title_block
+		(title "Corne Wireless / one reversible half")
+		(rev "B2-8mm")
+	)
+	(lib_symbols
+		(symbol "Corne:D"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Corne:NiceNano_AB"
+			(pin_names
+				(offset 0.75)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "NiceNano_v2"
+				(at 0 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "NiceNano_AB_0_1"
+				(rectangle
+					(start -12.7 16.51)
+					(end 12.7 -16.51)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "NiceNano_AB_1_1"
+				(pin passive line
+					(at -17.78 13.97 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 11.43 0)
+					(length 5.08)
+					(name "0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 8.89 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 6.35 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 3.81 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 1.27 0)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -1.27 0)
+					(length 5.08)
+					(name "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -3.81 0)
+					(length 5.08)
+					(name "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -6.35 0)
+					(length 5.08)
+					(name "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -8.89 0)
+					(length 5.08)
+					(name "7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -11.43 0)
+					(length 5.08)
+					(name "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -13.97 0)
+					(length 5.08)
+					(name "9"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -13.97 180)
+					(length 5.08)
+					(name "10"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -11.43 180)
+					(length 5.08)
+					(name "16"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -8.89 180)
+					(length 5.08)
+					(name "14"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -6.35 180)
+					(length 5.08)
+					(name "15"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -3.81 180)
+					(length 5.08)
+					(name "18"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -1.27 180)
+					(length 5.08)
+					(name "19"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 1.27 180)
+					(length 5.08)
+					(name "20"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 3.81 180)
+					(length 5.08)
+					(name "21"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 6.35 180)
+					(length 5.08)
+					(name "3.3V"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 8.89 180)
+					(length 5.08)
+					(name "RST"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 11.43 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 13.97 180)
+					(length 5.08)
+					(name "B+"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(symbol "NiceNano_AB_2_1"
+				(pin passive line
+					(at -17.78 13.97 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "101"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 11.43 0)
+					(length 5.08)
+					(name "0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "102"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 8.89 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "103"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 6.35 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "104"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 3.81 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "105"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 1.27 0)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "106"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -1.27 0)
+					(length 5.08)
+					(name "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "107"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -3.81 0)
+					(length 5.08)
+					(name "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "108"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -6.35 0)
+					(length 5.08)
+					(name "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "109"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -8.89 0)
+					(length 5.08)
+					(name "7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "110"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -11.43 0)
+					(length 5.08)
+					(name "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "111"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -13.97 0)
+					(length 5.08)
+					(name "9"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "112"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -13.97 180)
+					(length 5.08)
+					(name "10"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "113"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -11.43 180)
+					(length 5.08)
+					(name "16"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "114"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -8.89 180)
+					(length 5.08)
+					(name "14"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "115"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -6.35 180)
+					(length 5.08)
+					(name "15"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "116"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -3.81 180)
+					(length 5.08)
+					(name "18"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "117"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -1.27 180)
+					(length 5.08)
+					(name "19"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "118"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 1.27 180)
+					(length 5.08)
+					(name "20"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "119"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 3.81 180)
+					(length 5.08)
+					(name "21"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "120"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 6.35 180)
+					(length 5.08)
+					(name "3.3V"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "121"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 8.89 180)
+					(length 5.08)
+					(name "RST"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "122"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 11.43 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "123"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 13.97 180)
+					(length 5.08)
+					(name "B+"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "124"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Corne:SW_Push_45deg"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 3.048 1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push_45deg"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, normally open, two pins, 45° tilted"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_45deg_0_1"
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy -1.524 1.524) (xy -1.524 1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -1.1684 1.1684)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 2.54) (xy 2.54 -0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 1.016) (xy 2.032 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.143 -1.1938)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 -1.524) (xy 2.54 -2.54) (xy 2.54 -2.54) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -2.54 2.54 0)
+					(length 0)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -2.54 180)
+					(length 0)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Populate U1A (front) OR U1B (back), never both. Battery directly on module."
+		(exclude_from_sim no)
+		(at 370.84 149.86 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left)
+		)
+		(uuid "6fe6cbb5-8b9e-5280-9898-4ef7f9616a6d")
+	)
+	(text "REVERSIBLE  /  FRONT = LEFT   |   BACK = RIGHT   /   COL2ROW"
+		(exclude_from_sim no)
+		(at 25.4 19.05 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left)
+		)
+		(uuid "cb6da4da-8b48-5594-83b9-970405509008")
+	)
+	(no_connect
+		(at 482.6 44.45)
+		(uuid "0591091d-c34d-5e25-954b-4d4be5807f12")
+	)
+	(no_connect
+		(at 398.78 69.85)
+		(uuid "08f17ed0-19ff-5902-9550-a816e4ace403")
+	)
+	(no_connect
+		(at 434.34 72.39)
+		(uuid "0b730d37-0da0-5cb6-9e80-63aa4a4f95b5")
+	)
+	(no_connect
+		(at 482.6 46.99)
+		(uuid "1af42818-7b4e-5a7d-a37f-dd74204041da")
+	)
+	(no_connect
+		(at 482.6 54.61)
+		(uuid "327ae714-7e6e-5805-9c6f-f0b80f0c566c")
+	)
+	(no_connect
+		(at 518.16 52.07)
+		(uuid "3a6552e0-7d5a-516f-ab17-e1df779a8a86")
+	)
+	(no_connect
+		(at 398.78 57.15)
+		(uuid "49116dfb-1072-518b-8420-856a0ec63ca8")
+	)
+	(no_connect
+		(at 518.16 44.45)
+		(uuid "4f497f9f-3837-5f31-9c18-6d5970627403")
+	)
+	(no_connect
+		(at 434.34 44.45)
+		(uuid "5f2ba94e-e141-558a-8840-d8243b0c9c4f")
+	)
+	(no_connect
+		(at 482.6 57.15)
+		(uuid "7b360c7f-0100-5f4d-9fb4-e10d0f92216c")
+	)
+	(no_connect
+		(at 434.34 52.07)
+		(uuid "98d7c6de-e477-50ca-9e5d-dd0f14d38763")
+	)
+	(no_connect
+		(at 482.6 69.85)
+		(uuid "a008e850-db72-5b6f-8c28-17422fe41251")
+	)
+	(no_connect
+		(at 398.78 44.45)
+		(uuid "c0090e9e-82a7-599d-85c6-d571cee59b36")
+	)
+	(no_connect
+		(at 398.78 46.99)
+		(uuid "cce97463-54e0-581d-bea5-d0bbac5a7281")
+	)
+	(no_connect
+		(at 398.78 72.39)
+		(uuid "d5d4c968-110e-5aa4-aa8f-9436dec98641")
+	)
+	(no_connect
+		(at 518.16 69.85)
+		(uuid "d87f28cd-f7e1-5bd9-ae4f-dd0833e7a7eb")
+	)
+	(no_connect
+		(at 434.34 69.85)
+		(uuid "da8b26d4-0436-50dd-aec8-71ecf8866a75")
+	)
+	(no_connect
+		(at 398.78 54.61)
+		(uuid "dcf742bf-4d02-56bc-bcba-7d74475c4b10")
+	)
+	(no_connect
+		(at 482.6 72.39)
+		(uuid "eab2cace-dcb6-5c73-a37c-baaeb7b616a7")
+	)
+	(no_connect
+		(at 518.16 72.39)
+		(uuid "fcb9f078-001e-5b85-815a-e6adf96d0535")
+	)
+	(label "LK2"
+		(at 50.8 71.12 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "038d3c47-4bcf-5fdb-bdc8-86dec9ed823f")
+	)
+	(label "LK17"
+		(at 317.5 73.66 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "05098c20-a430-5d24-a87d-d7351e8db38a")
+	)
+	(label "LC1"
+		(at 111.76 111.76 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "0728b096-5444-5b1d-8de1-bccc85250a79")
+	)
+	(label "LR0"
+		(at 482.6 59.69 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "07fadeee-3fa9-519d-8823-002806ac298e")
+	)
+	(label "LC4"
+		(at 279.4 147.32 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "0b25909c-83b6-52d4-ab69-944fac8125a8")
+	)
+	(label "LR0"
+		(at 398.78 59.69 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "0b30fafc-80c0-553c-85bc-336a477f38a5")
+	)
+	(label "LK13"
+		(at 274.32 35.56 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "0f7ac401-1ea5-5304-9681-bc584411664a")
+	)
+	(label "LK18"
+		(at 317.5 109.22 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "10762f0e-2816-5ac5-9dba-90f4961db361")
+	)
+	(label "LK10"
+		(at 218.44 35.56 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "10967ba7-910c-58d2-a6ce-8520dbe40d30")
+	)
+	(label "LR2"
+		(at 398.78 64.77 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "126184ac-4170-5297-8851-a9a692b271bb")
+	)
+	(label "LC2"
+		(at 167.64 111.76 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "134dcfbf-97ef-5533-96da-7079d9582602")
+	)
+	(label "LK21"
+		(at 330.2 142.24 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "153c6676-fd04-5eee-b6fc-417264172e61")
+	)
+	(label "LC5"
+		(at 335.28 111.76 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "18477d2f-d59d-5f39-bcb4-369564d4fe4b")
+	)
+	(label "LK3"
+		(at 38.1 109.22 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "1aa1cf4c-0dc3-5ede-8a72-f132ed73b84e")
+	)
+	(label "LC5"
+		(at 335.28 40.64 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "1c8a15a7-2b60-58f8-9d79-5b1bf9fa4047")
+	)
+	(label "LK20"
+		(at 261.62 144.78 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "1ccda5a7-b30b-5be1-94fa-d4da9296d065")
+	)
+	(label "LR2"
+		(at 86.36 109.22 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "20fe0198-efd5-583a-afc0-005c974f00ed")
+	)
+	(label "LK7"
+		(at 149.86 38.1 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "22d955e6-3840-54cd-a9d2-84a8575d119d")
+	)
+	(label "LR1"
+		(at 198.12 73.66 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "22f49378-e77a-5cc0-a0ee-8f16b7396069")
+	)
+	(label "LR0"
+		(at 309.88 38.1 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "2bbf9310-43df-52d0-82b3-1ef41700a437")
+	)
+	(label "LC0"
+		(at 55.88 40.64 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "2d4a5d88-4a76-588b-8ca6-5c63b84bdebe")
+	)
+	(label "LGND"
+		(at 482.6 52.07 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "2ef823d1-b077-5203-85b0-ce4d21f0a22b")
+	)
+	(label "LK7"
+		(at 162.56 35.56 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "2efb5867-8a72-5fc3-9da9-a7e4f0b7a7e7")
+	)
+	(label "LR2"
+		(at 142.24 109.22 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "2f062d8e-6ba7-5773-82f9-0a38433068f5")
+	)
+	(label "LR2"
+		(at 30.48 109.22 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "35f4e440-14b7-5842-998a-fd311657d2df")
+	)
+	(label "LGND"
+		(at 398.78 52.07 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "36b7ad3c-0804-5851-bd92-43928285cc1e")
+	)
+	(label "LC1"
+		(at 434.34 57.15 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "36c29c82-c59f-5f6a-80d5-9782bb4c79f9")
+	)
+	(label "LRST"
+		(at 414.02 100.33 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "39033553-777e-59d0-9354-32d544b85bf8")
+	)
+	(label "LC2"
+		(at 434.34 59.69 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3db09411-a014-5e22-877d-472f47723cde")
+	)
+	(label "LK6"
+		(at 93.98 109.22 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3de6dd7e-3edc-5c55-b3c6-a102d33e3863")
+	)
+	(label "LC0"
+		(at 55.88 111.76 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3e5aa4cc-c1b6-5b0f-a59c-7cb780d1250a")
+	)
+	(label "LR2"
+		(at 254 109.22 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "3f3b2378-f454-51ca-8fef-20d9663bf97e")
+	)
+	(label "LC2"
+		(at 518.16 59.69 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "417489e2-cf11-53c1-8b37-26697e34a0f2")
+	)
+	(label "LK20"
+		(at 274.32 142.24 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "4dc11546-c365-54e9-86b4-3cdf5762d024")
+	)
+	(label "LK8"
+		(at 162.56 71.12 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "50acdf5b-fb30-5b5a-969f-5eb2080b5358")
+	)
+	(label "LR0"
+		(at 142.24 38.1 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "51a2652f-ae9c-56fc-9fe4-d55d85b77cbc")
+	)
+	(label "LRST"
+		(at 518.16 49.53 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "5400e4c9-7ffe-53e9-87c0-c9a74337e3e0")
+	)
+	(label "LGND"
+		(at 434.34 46.99 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "5702fc68-b126-5798-8b0b-8821af3b3f55")
+	)
+	(label "LC2"
+		(at 167.64 40.64 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "5a9df040-524b-5b2e-9b74-892790241fd9")
+	)
+	(label "LR1"
+		(at 142.24 73.66 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "6468c463-a93a-5372-a060-b816ea3e3bd2")
+	)
+	(label "LR1"
+		(at 254 73.66 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "671c6e47-ab85-5df3-a683-364e02c754f4")
+	)
+	(label "LR2"
+		(at 482.6 64.77 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "672cbdb3-117e-541e-b51d-f406f893015b")
+	)
+	(label "LK5"
+		(at 106.68 71.12 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "6771669d-22a9-5fbc-8efa-f0d5873a124d")
+	)
+	(label "LRST"
+		(at 434.34 49.53 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "67d448b4-4248-526e-ac08-b50d91862fdf")
+	)
+	(label "LR1"
+		(at 309.88 73.66 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "681c543a-4c1d-51ee-8f04-dd9716cf94cb")
+	)
+	(label "LC3"
+		(at 518.16 62.23 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "68a9f290-af05-5f11-9b60-ba14d0bd665e")
+	)
+	(label "LC4"
+		(at 518.16 64.77 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "70f584f2-6a0c-53ae-bcf3-3a3a7b12d163")
+	)
+	(label "LC3"
+		(at 434.34 62.23 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "720b7fd0-8b82-5669-b083-766614656702")
+	)
+	(label "LR3"
+		(at 482.6 67.31 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "740a6b9b-19fc-5334-9ff8-f44ea7f386a1")
+	)
+	(label "LC0"
+		(at 518.16 54.61 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "769cca97-5254-5fc7-a363-3b2cd2bbaedd")
+	)
+	(label "LC1"
+		(at 111.76 40.64 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7cbc99a8-b150-5298-9487-f3e0f518d670")
+	)
+	(label "LK1"
+		(at 50.8 35.56 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "7e7b9698-8f78-5883-8416-46e0e204783c")
+	)
+	(label "LK4"
+		(at 106.68 35.56 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "7f6d9bd7-75f1-5bba-9156-2afe36f556b8")
+	)
+	(label "LK2"
+		(at 38.1 73.66 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7f780bcb-5e0a-595d-8ddd-197eb8c579a1")
+	)
+	(label "LR0"
+		(at 254 38.1 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "80399ad2-d258-59b2-8227-bd5e2c7c9210")
+	)
+	(label "LK9"
+		(at 162.56 106.68 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "81084607-da75-5a53-a89d-bf140840e082")
+	)
+	(label "LK11"
+		(at 218.44 71.12 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "8483b071-92fa-50bc-92f7-482397f08f19")
+	)
+	(label "LK21"
+		(at 317.5 144.78 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "85932173-e3b4-5424-a869-4a0a64b3c03a")
+	)
+	(label "LC3"
+		(at 223.52 40.64 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "862187a8-90ca-5077-bf6f-5317440e80c9")
+	)
+	(label "LK15"
+		(at 274.32 106.68 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "8a296b33-83e8-5aef-93a8-71eeff71332b")
+	)
+	(label "LK19"
+		(at 218.44 142.24 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "8b464bff-440c-548e-acfa-8ca64de0155e")
+	)
+	(label "LC1"
+		(at 518.16 57.15 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "8df1f0c1-dcb9-5cc6-9dcd-dcd4c507a161")
+	)
+	(label "LC4"
+		(at 279.4 40.64 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "91894146-a6c6-54ac-9428-8a9a6861dc4a")
+	)
+	(label "LC0"
+		(at 55.88 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "92ea5590-e362-58cc-97c0-34d5aadc398d")
+	)
+	(label "LK8"
+		(at 149.86 73.66 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9497a662-e5d6-5f3f-a259-9c36aaf96a22")
+	)
+	(label "LC1"
+		(at 111.76 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "98aa53d7-a9f0-52ae-95e7-a8c05a317024")
+	)
+	(label "LK19"
+		(at 205.74 144.78 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "99b8656a-aebb-5653-b456-fea046c9e09f")
+	)
+	(label "LK5"
+		(at 93.98 73.66 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a83dc8f-1c4c-5181-9797-9ea296e2e435")
+	)
+	(label "LK15"
+		(at 261.62 109.22 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9d63b80c-10d2-5903-9461-f4b4b8f0a17f")
+	)
+	(label "LK16"
+		(at 330.2 35.56 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "9e9418af-016a-5945-b1eb-48d6823b1c0e")
+	)
+	(label "LR1"
+		(at 86.36 73.66 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "9eab4f0e-bf20-5c0f-afd7-4cdfd0157a0a")
+	)
+	(label "LK1"
+		(at 38.1 38.1 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a4abd2c5-a160-50da-b8e4-ac9b36dbb9c7")
+	)
+	(label "LR3"
+		(at 398.78 67.31 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "a6bbefb4-3b3e-52dd-ada1-f88fde281cbe")
+	)
+	(label "LC0"
+		(at 434.34 54.61 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a89cc889-e78a-599c-9f68-44edef6bbcf6")
+	)
+	(label "LK13"
+		(at 261.62 38.1 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "addefa00-9686-5c74-961e-2436c1d6d588")
+	)
+	(label "LK14"
+		(at 261.62 73.66 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae9dfd86-45a0-5d1e-b152-0c9c2b00d68c")
+	)
+	(label "LK17"
+		(at 330.2 71.12 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "b5e893bc-0fc1-5c18-974f-b9ad07bc6024")
+	)
+	(label "LK12"
+		(at 205.74 109.22 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "badaa1d9-4c53-5134-a09f-429ccdad65fd")
+	)
+	(label "LGND"
+		(at 482.6 49.53 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "beb0d53f-4110-591d-8f08-e6583ca9bd3f")
+	)
+	(label "LK9"
+		(at 149.86 109.22 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c000d21f-fefc-58bb-ac7c-85e8cce59406")
+	)
+	(label "LC3"
+		(at 223.52 111.76 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c3333490-65b3-52c0-b3a3-347219052575")
+	)
+	(label "LC5"
+		(at 335.28 147.32 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c4235546-65f3-59b9-b2e1-34e42dc1efda")
+	)
+	(label "LR3"
+		(at 198.12 144.78 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "c5235524-92fc-5de2-991f-b635965afeea")
+	)
+	(label "LK11"
+		(at 205.74 73.66 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c944656f-ece7-5ee5-835f-a26be29c4474")
+	)
+	(label "LK16"
+		(at 317.5 38.1 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ca7b01be-b44b-511d-859c-7c30b7f3d2d2")
+	)
+	(label "LR1"
+		(at 30.48 73.66 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "cb413096-d0fe-5be9-a8b4-a7bc916852d5")
+	)
+	(label "LR2"
+		(at 198.12 109.22 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "d235143c-cb1e-5ea0-a082-d978c6de796e")
+	)
+	(label "LC3"
+		(at 223.52 147.32 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d38370e3-e664-58d4-afad-64e98f2a0642")
+	)
+	(label "LC5"
+		(at 335.28 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d5f50c1c-6aa0-5d9c-9842-9899a6b403a7")
+	)
+	(label "LK12"
+		(at 218.44 106.68 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "d8a19c00-22ea-56b8-90fc-08cdf986952a")
+	)
+	(label "LC3"
+		(at 223.52 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "da568a0a-3bfd-54ee-91c3-b7d4a39f61c8")
+	)
+	(label "LGND"
+		(at 518.16 46.99 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "dbd75ff0-5cae-529a-b811-c31b53549e7f")
+	)
+	(label "LC2"
+		(at 167.64 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc06decb-37ec-5755-b948-cc4ff950cb73")
+	)
+	(label "LR0"
+		(at 198.12 38.1 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "de887de4-b615-5c18-ba2b-938ae74e0ec7")
+	)
+	(label "LK14"
+		(at 274.32 71.12 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "e10fc073-7108-5e3f-b85f-0605b775b805")
+	)
+	(label "LC4"
+		(at 279.4 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e3f25856-e381-5ca4-95ca-d15b191b7df2")
+	)
+	(label "LR0"
+		(at 86.36 38.1 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "e4173e37-d893-5540-a767-14a56030a2b3")
+	)
+	(label "LC4"
+		(at 279.4 111.76 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e5d3a74b-83e8-55db-900f-36d1e39e3ec2")
+	)
+	(label "LC5"
+		(at 518.16 67.31 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e6055ac7-d71c-51ea-bc5e-c53a69b9f491")
+	)
+	(label "LK3"
+		(at 50.8 106.68 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "e7524896-2ff8-5550-8aed-4ec94ed28359")
+	)
+	(label "LR1"
+		(at 482.6 62.23 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "eb9672d6-6ffb-5264-9e84-825cefaf3fb7")
+	)
+	(label "LGND"
+		(at 419.1 105.41 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ebc0b92e-ded5-5f8d-83bb-cea115f483b6")
+	)
+	(label "LK6"
+		(at 106.68 106.68 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "ec732683-44c8-5de8-985b-ba62c04244de")
+	)
+	(label "LK10"
+		(at 205.74 38.1 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "edeba932-66df-580f-835b-dc925104e990")
+	)
+	(label "LR3"
+		(at 309.88 144.78 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "efd37ff4-e6ae-59ba-b51b-7494191ff505")
+	)
+	(label "LR2"
+		(at 309.88 109.22 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "efd58b6a-cb57-58b5-a2b6-5e939e4a07cd")
+	)
+	(label "LC4"
+		(at 434.34 64.77 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "f007914a-3fee-56d1-92e1-f84d2a7f7521")
+	)
+	(label "LC5"
+		(at 434.34 67.31 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "f1ceacdc-e6ca-5c26-be7a-76713d322074")
+	)
+	(label "LK4"
+		(at 93.98 38.1 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "f40e2f06-8a17-5d79-bdf4-5e9ff71e9ff1")
+	)
+	(label "LGND"
+		(at 398.78 49.53 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "f7a38d82-d4ac-5e77-9f07-cc960f63f9b2")
+	)
+	(label "LK18"
+		(at 330.2 106.68 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "f956653a-396e-5153-8e3c-870144b334a6")
+	)
+	(label "LR1"
+		(at 398.78 62.23 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "fbaec179-381d-5e4f-ae16-cd575dfe0e33")
+	)
+	(label "LR0"
+		(at 30.48 38.1 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "fc70db77-48e4-537e-8f64-f3e27495b0a4")
+	)
+	(label "LR3"
+		(at 254 144.78 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "fef76750-16bc-5ea7-8bca-1dea29cc8356")
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 34.29 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "03ddb7ed-6971-5594-9779-dc864c02bb6e")
+		(property "Reference" "D1"
+			(at 34.29 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 34.29 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 34.29 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 34.29 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e3860166-c2c5-5c9a-befe-fc38c7c130fc")
+		)
+		(pin "2"
+			(uuid "fc73d223-bb3b-53ab-824a-283d73c8f027")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 146.05 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "08a6836b-79f4-5b26-825b-da4d9a1ade10")
+		(property "Reference" "D8"
+			(at 146.05 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 146.05 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 146.05 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 146.05 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e2868132-7f9b-5898-b33a-e56c7a9435c3")
+		)
+		(pin "2"
+			(uuid "7ad9203d-c795-5001-afdd-c4dad2d0e2f0")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 313.69 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0c79bc33-4154-562a-a8e0-3f8c6b53dc68")
+		(property "Reference" "D16"
+			(at 313.69 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 313.69 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 313.69 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 313.69 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 313.69 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "11e74891-7e9b-5619-9487-12781b8c46e4")
+		)
+		(pin "2"
+			(uuid "bfcea533-a355-576c-b367-ebbd92570b5a")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 53.34 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0d690ef3-6028-50f8-a03c-6b97b1ab4fa6")
+		(property "Reference" "SW2"
+			(at 53.34 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 53.34 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 53.34 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 53.34 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "46b38c20-1d6f-56a9-85d5-68fe7f347775")
+		)
+		(pin "2"
+			(uuid "ad1ac498-ba39-5e91-a3b0-b04cc038c3bb")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 90.17 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1a43ae3f-cd56-5dc1-b0a1-5a26f66f31d8")
+		(property "Reference" "D5"
+			(at 90.17 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 90.17 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 90.17 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 90.17 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3d7812e2-b529-54a0-8d87-fec4c9f391ff")
+		)
+		(pin "2"
+			(uuid "57bc586b-5466-57d1-b820-7f018454f9d7")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 109.22 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1bd0ce24-f3da-5d1d-bd4b-9a63bafe9e4b")
+		(property "Reference" "SW4"
+			(at 109.22 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 109.22 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 109.22 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "79acba12-ea79-5e3c-9559-b306563abfcf")
+		)
+		(pin "2"
+			(uuid "a5fa9667-a25c-570b-b337-b764fefaf45f")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 201.93 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "23dbba29-80e1-529d-9f38-160522afc4b8")
+		(property "Reference" "D10"
+			(at 201.93 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 201.93 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 201.93 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 201.93 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6ef6d454-ce4c-52f9-b850-dcc934ef4ead")
+		)
+		(pin "2"
+			(uuid "2bc7e86c-2a33-57ed-8da7-3dba1b1dd6d7")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 220.98 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "27b29a7a-1e69-57ed-a6d1-2cb71d53337a")
+		(property "Reference" "SW10"
+			(at 220.98 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 220.98 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 220.98 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 220.98 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c15f2343-4068-5362-8ac6-147c689341a2")
+		)
+		(pin "2"
+			(uuid "3244f293-6403-5a90-8dca-c1a758c40417")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 332.74 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "29d8862a-6ceb-5061-962d-62e81d654aec")
+		(property "Reference" "SW17"
+			(at 332.74 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 332.74 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 332.74 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 332.74 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 332.74 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0716da4a-671c-5475-a114-29d240dc271e")
+		)
+		(pin "2"
+			(uuid "dfffbf86-c46d-5afe-8a57-0f8dafc8fe1d")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 313.69 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "37b7dac7-77a8-574b-ae85-820b64acf091")
+		(property "Reference" "D17"
+			(at 313.69 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 313.69 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 313.69 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 313.69 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 313.69 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3a4ece23-9038-5461-9609-26386624d1e2")
+		)
+		(pin "2"
+			(uuid "2aada4d5-c611-5a18-aed3-2d2cd7fed85f")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 109.22 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3df7de10-9933-57ee-9353-ce82d80c7ffb")
+		(property "Reference" "SW6"
+			(at 109.22 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 109.22 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 109.22 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6fec7a82-e459-5237-9a31-3efcfca23682")
+		)
+		(pin "2"
+			(uuid "4cc4251c-a94f-5a81-8e67-ddae94f546c7")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 220.98 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "41720f56-be21-5d8d-895a-06589ee52e14")
+		(property "Reference" "SW11"
+			(at 220.98 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 220.98 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 220.98 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 220.98 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3b0f3696-add8-53ca-b40f-a88970d0cb3a")
+		)
+		(pin "2"
+			(uuid "d48554cc-beba-5153-86c1-d21ed517059b")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 276.86 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "47eb62fb-89d6-5a12-86e6-6240b84018bc")
+		(property "Reference" "SW15"
+			(at 276.86 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 276.86 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 276.86 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 276.86 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 276.86 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1db348f5-0579-5ecc-9cdc-22f38ee047a0")
+		)
+		(pin "2"
+			(uuid "c58ff757-25b5-592f-9302-7a610e64a25c")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 53.34 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "48205760-fa1d-53ea-a1c9-dc1dad6ce240")
+		(property "Reference" "SW3"
+			(at 53.34 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 53.34 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 53.34 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 53.34 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ed4f746b-8867-595c-9d5b-450c897b58a2")
+		)
+		(pin "2"
+			(uuid "e4f72fed-d4dd-52cc-98cc-08d6d7f6814a")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 276.86 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b1f41b7-7bbd-5d56-b0fc-177eea145280")
+		(property "Reference" "SW14"
+			(at 276.86 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 276.86 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 276.86 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 276.86 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 276.86 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e31e4e82-0c24-59fc-b2b6-aa97e095641d")
+		)
+		(pin "2"
+			(uuid "4ee95625-e8ef-5d50-9916-b31308d001e4")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 165.1 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4e62f692-5836-5d15-a2b5-16ee25a62738")
+		(property "Reference" "SW8"
+			(at 165.1 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 165.1 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 165.1 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 165.1 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58690d48-c105-5fb2-8581-b86037110be8")
+		)
+		(pin "2"
+			(uuid "771541bc-e57b-5317-a27c-3429406ec1be")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 257.81 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5367d18b-c37f-5dbc-bca9-285197b40b4f")
+		(property "Reference" "D13"
+			(at 257.81 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 257.81 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 257.81 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 257.81 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "37bed7ca-a884-52eb-89f7-e96a3c56a600")
+		)
+		(pin "2"
+			(uuid "80e98870-1689-530f-84e7-6f74a7be8bd1")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:NiceNano_AB")
+		(at 500.38 58.42 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "54ed6817-6d7d-5a6e-8ac2-25d98b444deb")
+		(property "Reference" "U1"
+			(at 500.38 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "nice!nano v2"
+			(at 500.38 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:NiceNano_AB"
+			(at 500.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 500.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 500.38 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "101"
+			(uuid "e8a28ce6-96a6-5961-aaab-27b2bbabcc6c")
+		)
+		(pin "102"
+			(uuid "97cb44c5-a416-5738-8c11-debd982553bc")
+		)
+		(pin "103"
+			(uuid "aa8474de-152f-5c37-a4a8-2d6e0aff072f")
+		)
+		(pin "104"
+			(uuid "58d2ec59-583a-5927-9d74-5c6c2cca737e")
+		)
+		(pin "105"
+			(uuid "b36a2ba4-33b6-52d9-b8a9-5c502106e766")
+		)
+		(pin "106"
+			(uuid "4f06ac13-e516-5fd9-99c7-fc8abd556995")
+		)
+		(pin "107"
+			(uuid "7d58290e-c833-5749-83d9-efda9f2e94d6")
+		)
+		(pin "108"
+			(uuid "73b5adf0-2882-5f46-b7fb-a51537f43b74")
+		)
+		(pin "109"
+			(uuid "d05913f3-aae9-5620-b225-cec97bea89a5")
+		)
+		(pin "110"
+			(uuid "0ee1d72b-8ece-57cd-84f4-ca6046686da7")
+		)
+		(pin "111"
+			(uuid "ccb41b3b-790d-5f09-aec8-03c7950d5f5f")
+		)
+		(pin "112"
+			(uuid "45e8b9b1-5c54-5093-b4af-82a50a864e1b")
+		)
+		(pin "113"
+			(uuid "00a652fd-d56c-5f89-b4ac-eb0e8aabd124")
+		)
+		(pin "114"
+			(uuid "b7b7e2b7-1007-5cb3-b7f0-bf8741f24175")
+		)
+		(pin "115"
+			(uuid "4332293d-99a0-5602-bc15-df8033b1f7dd")
+		)
+		(pin "116"
+			(uuid "d5581af0-be91-5509-a46d-64256c5b4540")
+		)
+		(pin "117"
+			(uuid "659f2ca7-7ac6-56bb-98a9-6646f59aa612")
+		)
+		(pin "118"
+			(uuid "e63ad398-c1ba-5c71-9d05-2d843bff61c1")
+		)
+		(pin "119"
+			(uuid "858df446-0f53-50ef-922d-eded61dfc12c")
+		)
+		(pin "120"
+			(uuid "112c725b-7216-532b-84e0-daafc736494b")
+		)
+		(pin "121"
+			(uuid "9dc16af9-8fd7-5c9b-9a9d-7bcfb7c1c248")
+		)
+		(pin "122"
+			(uuid "fed79a24-5f70-5353-80ec-6daa9df1714b")
+		)
+		(pin "123"
+			(uuid "fdbde04a-f57b-5bb1-865e-69558ba38239")
+		)
+		(pin "124"
+			(uuid "f2d7e1d9-1233-50bc-a362-f433767e60ca")
+		)
+		(pin "7"
+			(uuid "d8f534e4-3f4f-4df8-84cd-4a9128fedaaa")
+		)
+		(pin "6"
+			(uuid "a8c4a084-2f3b-4f81-a497-60623059abcb")
+		)
+		(pin "1"
+			(uuid "745510a6-63c2-4ed0-8c8b-8aaae3737da1")
+		)
+		(pin "5"
+			(uuid "83dbb501-e9f0-4113-aeb4-19cd99c34597")
+		)
+		(pin "4"
+			(uuid "e665f6fa-9803-49f4-beaf-ee36203bb4d1")
+		)
+		(pin "3"
+			(uuid "76dea525-604a-4526-b08d-1a7bb3fe3752")
+		)
+		(pin "2"
+			(uuid "1771f255-9ea1-4495-950a-a14eeca9aa38")
+		)
+		(pin "8"
+			(uuid "966a230a-b116-464d-8f22-c53ac9e711ea")
+		)
+		(pin "17"
+			(uuid "4d387848-60c9-409b-9643-57f00835b0ce")
+		)
+		(pin "14"
+			(uuid "b913e7e4-04d7-4568-ad0a-19809d6acd1c")
+		)
+		(pin "21"
+			(uuid "fd8ccbcb-44a1-4d89-bbf6-0df8ceed248a")
+		)
+		(pin "16"
+			(uuid "21d14b4d-0804-4bd9-82a2-701093674f94")
+		)
+		(pin "11"
+			(uuid "40a85576-5cca-4eeb-aa30-ceabfd607a60")
+		)
+		(pin "15"
+			(uuid "7375cccb-5ba7-430c-b37c-f04e7dcfb598")
+		)
+		(pin "24"
+			(uuid "61b1958b-be86-4cf3-98f3-f5b966e83693")
+		)
+		(pin "19"
+			(uuid "1429e098-4d4c-4951-b2d7-ca636e031604")
+		)
+		(pin "20"
+			(uuid "926ed214-115f-439a-82df-0d0d26379a2a")
+		)
+		(pin "22"
+			(uuid "e9d1907e-f03e-4f45-a495-b9a4cdec606c")
+		)
+		(pin "13"
+			(uuid "4850a058-38c2-4d52-b3f3-ea366a2ab462")
+		)
+		(pin "10"
+			(uuid "43add6dc-f2af-47fc-b0c8-0705da9c3cf3")
+		)
+		(pin "12"
+			(uuid "13a1dd47-75e6-4e8c-a6f7-c40b9758ca8f")
+		)
+		(pin "9"
+			(uuid "c07b253e-8d33-4ee6-ac7e-c53c4ad801e5")
+		)
+		(pin "18"
+			(uuid "fbc1c79c-2c46-406c-967e-0e2e90daf974")
+		)
+		(pin "23"
+			(uuid "0295be03-b913-4df8-9051-6dda69ef769c")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "U1")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 313.69 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "639f43ef-435f-5c2a-aeeb-dbe425a3143a")
+		(property "Reference" "D18"
+			(at 313.69 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 313.69 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 313.69 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 313.69 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 313.69 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "19dc99d1-2b45-5936-9498-fe0d9f6d2b82")
+		)
+		(pin "2"
+			(uuid "8bf2b5b3-aa37-59d9-883e-b463e1c77973")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 332.74 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "63ffc579-e5a2-57e1-91fe-50f0ec82ec88")
+		(property "Reference" "SW16"
+			(at 332.74 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 332.74 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 332.74 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 332.74 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 332.74 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf251b75-b3ef-593e-831d-4e1d3fed71f1")
+		)
+		(pin "2"
+			(uuid "71e24483-150c-50f7-a1f0-5f603fb2e361")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 109.22 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6cb4fade-5bfc-5d90-b54a-89544a745ad1")
+		(property "Reference" "SW5"
+			(at 109.22 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 109.22 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 109.22 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c19c916-7b5d-506a-82cb-fb382f9e78cb")
+		)
+		(pin "2"
+			(uuid "f654538b-4031-5f07-9f5d-014a300b2b1b")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 146.05 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7618ccce-ca2e-5c0f-b9d7-7ec4602fcdc8")
+		(property "Reference" "D7"
+			(at 146.05 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 146.05 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 146.05 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 146.05 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fb846f14-bf3b-55a6-9d9c-ba98589815ed")
+		)
+		(pin "2"
+			(uuid "f1b1fe42-a803-5d92-9d6c-3ac8a508cf92")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 34.29 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "79f15304-0c11-54c9-aa40-542b0934a118")
+		(property "Reference" "D3"
+			(at 34.29 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 34.29 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 34.29 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 34.29 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "635d613d-55a1-5034-a341-0363ef2bce47")
+		)
+		(pin "2"
+			(uuid "fc4c4b69-7ffa-5ca5-ae5d-c296136d5998")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 201.93 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7c50195f-a9cf-5518-a3e8-e1d54ec06882")
+		(property "Reference" "D11"
+			(at 201.93 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 201.93 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 201.93 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 201.93 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "11f408f7-ca56-593b-9992-f24bfddd19bb")
+		)
+		(pin "2"
+			(uuid "2380ffa0-2e07-585b-825a-a301c3e3d938")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 220.98 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7ddf8e0d-453b-529c-94b3-041b080e2135")
+		(property "Reference" "SW19"
+			(at 220.98 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 220.98 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 220.98 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 220.98 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b2b0a4c8-d9bb-5c4a-ab03-f714c534bfb1")
+		)
+		(pin "2"
+			(uuid "18253dd7-9895-539d-a0eb-c8e52d1b89d9")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 220.98 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "83838df8-8276-50e2-bba3-4addbc77e9ea")
+		(property "Reference" "SW12"
+			(at 220.98 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 220.98 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 220.98 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 220.98 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3d24a6fa-f6b5-5d64-8cf2-ed53e7e0dc14")
+		)
+		(pin "2"
+			(uuid "af54385b-0f7b-5061-a5a7-69ebbc280d9a")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 276.86 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "87dad79d-860e-5a81-96c9-08a36887780b")
+		(property "Reference" "SW13"
+			(at 276.86 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 276.86 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 276.86 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 276.86 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 276.86 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "16ad6218-7757-571e-9bef-e93f808e44c5")
+		)
+		(pin "2"
+			(uuid "42331f6d-63b6-54bb-9b83-ddad752eb16e")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 201.93 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8854d36e-b47d-5b42-af28-9a87bba289ea")
+		(property "Reference" "D19"
+			(at 201.93 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 201.93 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 201.93 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 201.93 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5bffaa72-5edf-5817-b8d7-36341b53bfca")
+		)
+		(pin "2"
+			(uuid "1211c16f-7c4a-5d01-ab40-8f0c1502e136")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 165.1 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "96b4ad3f-6a91-5acb-af42-0794c5b3ab0f")
+		(property "Reference" "SW9"
+			(at 165.1 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 165.1 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 165.1 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 165.1 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "35d40195-3be4-5172-8cc7-a763557e5a6b")
+		)
+		(pin "2"
+			(uuid "85939c1d-6dff-5f85-aa47-ad0bbc82087f")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 257.81 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9953b161-325c-5683-a1a3-b58408938348")
+		(property "Reference" "D15"
+			(at 257.81 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 257.81 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 257.81 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 257.81 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "00ab0b6d-8c14-55ed-8176-ffd1408bf313")
+		)
+		(pin "2"
+			(uuid "9e953b97-fb94-5474-946b-ca53a1d2d21d")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 201.93 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9bf0d969-09f0-5c01-9709-9b51b809063a")
+		(property "Reference" "D12"
+			(at 201.93 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 201.93 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 201.93 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 201.93 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "48658d80-a2e3-5a43-b6e7-a728b442087c")
+		)
+		(pin "2"
+			(uuid "498f39fb-64e5-5fed-9f86-9f4f2dd40f63")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 257.81 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9dbf7b46-0237-58db-a92d-fe4db7a3f7c0")
+		(property "Reference" "D20"
+			(at 257.81 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 257.81 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 257.81 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 257.81 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d06d1cae-b99f-5ffe-ada6-18d2543ce836")
+		)
+		(pin "2"
+			(uuid "5594e327-3ed6-5919-87d3-15e770640bad")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 90.17 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a50fd999-113f-5e55-8e82-32af26bcad53")
+		(property "Reference" "D6"
+			(at 90.17 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 90.17 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 90.17 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 90.17 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d3638e88-980d-5ed4-a516-f388a04dd5e2")
+		)
+		(pin "2"
+			(uuid "19662d74-0c5e-5f51-8d3b-eda946680e21")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 332.74 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a8d430f9-d089-52e1-9bd6-23262b2f71cd")
+		(property "Reference" "SW18"
+			(at 332.74 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 332.74 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 332.74 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 332.74 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 332.74 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "184099a1-b299-5892-af02-8130103450ce")
+		)
+		(pin "2"
+			(uuid "ad823bfc-c417-5edd-9a02-cd84937069d1")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 313.69 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa601439-6ca2-5d18-b5ec-6ca4215f0760")
+		(property "Reference" "D21"
+			(at 313.69 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 313.69 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 313.69 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 313.69 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 313.69 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f21fadaf-4017-52cb-b09c-94c7e7429148")
+		)
+		(pin "2"
+			(uuid "2c51c841-d71e-58ce-91a2-39a0061c4b6e")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 416.56 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aac0d7af-4c26-517a-9eef-e394b2e50f78")
+		(property "Reference" "SW43"
+			(at 416.56 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Reset TS-1088R"
+			(at 416.56 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:Reset_AB"
+			(at 416.56 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 416.56 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 416.56 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3b200585-82dd-5b6e-84c9-c7fd87ee0102")
+		)
+		(pin "2"
+			(uuid "dce19b53-8f36-5715-a969-bbbcd1ddbb87")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 165.1 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aec77f14-9f6b-5763-b400-58491ddab12e")
+		(property "Reference" "SW7"
+			(at 165.1 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 165.1 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 165.1 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 165.1 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3eb8d84-d224-529c-aec1-8f9f37480ab4")
+		)
+		(pin "2"
+			(uuid "6e685508-9cb3-56c9-af53-b4f1de2425ec")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 276.86 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b63c730a-af77-54d8-b0be-4b9821745444")
+		(property "Reference" "SW20"
+			(at 276.86 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 276.86 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 276.86 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 276.86 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 276.86 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5de62660-6f1b-51d7-a3b5-410c417da392")
+		)
+		(pin "2"
+			(uuid "1556486d-dd4e-54a5-9bf0-a1c5fc240fbd")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 90.17 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bc677111-81e8-5745-a7c5-26ea7f1036ba")
+		(property "Reference" "D4"
+			(at 90.17 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 90.17 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 90.17 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 90.17 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20da2fbe-79a1-595b-9c4a-29d99fe3345e")
+		)
+		(pin "2"
+			(uuid "e52c9ead-5347-5a44-b5b5-92b9e96ec380")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 332.74 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "be9d2d7f-a5c8-5cb1-8112-24954f3d5137")
+		(property "Reference" "SW21"
+			(at 332.74 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1.5u"
+			(at 332.74 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1_5u"
+			(at 332.74 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 332.74 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 332.74 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "620c7e9a-a344-5d7f-b21f-bb9142aba645")
+		)
+		(pin "2"
+			(uuid "d6d68c30-54d7-55dd-bb6a-1274a43be915")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 146.05 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c4f6fe56-96ec-5e71-b175-00f8df07d443")
+		(property "Reference" "D9"
+			(at 146.05 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 146.05 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 146.05 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 146.05 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0fe097e9-4880-51ce-a3e2-08ddbac8c8c9")
+		)
+		(pin "2"
+			(uuid "0cb75736-1c08-5c7d-9ad4-d7c2c5eb9d9a")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:NiceNano_AB")
+		(at 416.56 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c801e473-48bf-5bf4-9352-731562cecc6e")
+		(property "Reference" "U1"
+			(at 416.56 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "nice!nano v2"
+			(at 416.56 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:NiceNano_AB"
+			(at 416.56 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 416.56 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 416.56 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e969f48-20f8-5e2b-a7d5-78e751d772a2")
+		)
+		(pin "2"
+			(uuid "c5ce603a-bbac-5c41-90dc-6ec58edb5e7c")
+		)
+		(pin "3"
+			(uuid "2dcc4d1f-cd31-50df-9d0a-cb94e851801f")
+		)
+		(pin "4"
+			(uuid "273cd6a8-6e50-51da-8283-2b41f2167b51")
+		)
+		(pin "5"
+			(uuid "5183c38a-8d40-59bb-a1bc-a82ada57c6e4")
+		)
+		(pin "6"
+			(uuid "2593ac71-c47d-5994-b8e6-815cae3e7496")
+		)
+		(pin "7"
+			(uuid "cea8f498-28d4-52ef-8b42-acf5102f26df")
+		)
+		(pin "8"
+			(uuid "133c9499-4ac4-531e-a462-5544788a8519")
+		)
+		(pin "9"
+			(uuid "11582287-a72e-5d0d-b15e-1d6c359930b5")
+		)
+		(pin "10"
+			(uuid "33568255-a6f0-5fa0-a42d-5e051e09ce54")
+		)
+		(pin "11"
+			(uuid "e6545e93-d24c-5838-b613-152e75d6a349")
+		)
+		(pin "12"
+			(uuid "929cbc33-3f13-55ba-b8d3-09c86e7e40f5")
+		)
+		(pin "13"
+			(uuid "c12f6d1a-46f3-5bad-aa97-b666e919fcc9")
+		)
+		(pin "14"
+			(uuid "8d7cf4f4-027f-5a1b-aecf-389505234ec4")
+		)
+		(pin "15"
+			(uuid "136e2035-bc7e-5d9b-9126-c4b85c74a0fd")
+		)
+		(pin "16"
+			(uuid "2b757ddd-4151-5712-8241-e9902d281adc")
+		)
+		(pin "17"
+			(uuid "5b87dfac-e091-542f-8959-0820780e1ba0")
+		)
+		(pin "18"
+			(uuid "760804d0-d42d-5d4b-a63c-a83aa4da2140")
+		)
+		(pin "19"
+			(uuid "3f83fe1d-03a1-5bf0-a36d-140ad4a964b7")
+		)
+		(pin "20"
+			(uuid "88b5c394-e83c-574e-816d-b919f21ec1d0")
+		)
+		(pin "21"
+			(uuid "dca7a71f-a697-5667-a2a9-247941b1d4ee")
+		)
+		(pin "22"
+			(uuid "d0e7a5ad-30f9-55ba-bf31-543ef27b57de")
+		)
+		(pin "23"
+			(uuid "baee043c-8539-5710-be6a-cf7a4f09ff5e")
+		)
+		(pin "24"
+			(uuid "a14a3e5f-0d30-5805-9c76-06660a62b444")
+		)
+		(pin "103"
+			(uuid "313bfc35-bd6c-4ad5-b1c0-c76af0a2e4c7")
+		)
+		(pin "105"
+			(uuid "3190d352-0e08-41f0-81fb-46ca0bae75a2")
+		)
+		(pin "104"
+			(uuid "8eb5b80c-17cb-434f-8681-dbc71574f5e0")
+		)
+		(pin "102"
+			(uuid "e9a3285d-f9de-4595-a229-a4f1438cb79f")
+		)
+		(pin "101"
+			(uuid "397bb1fb-503c-4a37-bac9-f8bb1f3ebd0a")
+		)
+		(pin "124"
+			(uuid "a6f88d8d-7e69-4efa-8816-54975246028c")
+		)
+		(pin "120"
+			(uuid "39612131-8b68-4a0c-b8db-e073d1566ce4")
+		)
+		(pin "121"
+			(uuid "c937b5c0-2c73-4010-8875-2065867aec05")
+		)
+		(pin "114"
+			(uuid "9c1e6afa-d292-46f7-b3cb-ecb2a750e6db")
+		)
+		(pin "113"
+			(uuid "4098b877-3488-4098-a9c6-48b75687c129")
+		)
+		(pin "106"
+			(uuid "37a3b945-0990-44b1-b20c-8a40af6641b9")
+		)
+		(pin "115"
+			(uuid "5a7ff2e8-c1c2-422d-9be4-57bc6bc474f0")
+		)
+		(pin "109"
+			(uuid "3196bd30-a10c-465b-beac-47d0eb3f65cb")
+		)
+		(pin "119"
+			(uuid "da58bcd7-e8b3-443e-95bf-bb1509a6e45e")
+		)
+		(pin "118"
+			(uuid "aec9815c-44dc-48f1-93fd-76be095831f7")
+		)
+		(pin "111"
+			(uuid "0dc6ab0b-8c72-4b6f-9642-f4b0ba7628ad")
+		)
+		(pin "123"
+			(uuid "f0d9f76e-7f4d-4682-9a00-a5760f5a6753")
+		)
+		(pin "110"
+			(uuid "8634b24f-95c5-4037-90aa-5246a819e110")
+		)
+		(pin "117"
+			(uuid "5be72fd4-a896-4be3-8c9e-e9bddab9bf57")
+		)
+		(pin "116"
+			(uuid "ca21d6c2-56a4-4cf0-9f96-c34daf64489e")
+		)
+		(pin "107"
+			(uuid "e53074af-f17d-4c9b-b79f-e66039653b13")
+		)
+		(pin "112"
+			(uuid "0b7cf0f5-3220-4fdc-b146-fec2b24f4e1f")
+		)
+		(pin "108"
+			(uuid "43989a32-4a95-485c-800a-ed5f25dced78")
+		)
+		(pin "122"
+			(uuid "ac4780ab-a905-4158-a28c-7004d66dc1ee")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 34.29 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "caffb35a-a28a-5fba-a46f-a294508f08ff")
+		(property "Reference" "D2"
+			(at 34.29 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 34.29 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 34.29 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 34.29 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4c41c201-a228-59e4-b5b3-b2f9828d232c")
+		)
+		(pin "2"
+			(uuid "f1b42bfc-cb13-5583-8261-218a83a1c876")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:D")
+		(at 257.81 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d65af984-11e6-5188-847c-174f5706f2d6")
+		(property "Reference" "D14"
+			(at 257.81 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 257.81 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:SOD123_AB"
+			(at 257.81 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 257.81 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aa06cf01-9b89-5872-b7df-c068b3b46849")
+		)
+		(pin "2"
+			(uuid "fccddbc8-1023-50b2-a6c1-74b1190d1772")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "D14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Corne:SW_Push_45deg")
+		(at 53.34 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "decf3e3c-9293-505c-bcb7-7f578bfde9e6")
+		(property "Reference" "SW1"
+			(at 53.34 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Choc V2 1u"
+			(at 53.34 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Corne:ChocV2_AB_1u"
+			(at 53.34 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 53.34 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a57da4ba-4e52-5514-99b4-c843da92797f")
+		)
+		(pin "2"
+			(uuid "e1eaee06-f188-557a-917d-ac56756ee9fd")
+		)
+		(instances
+			(project "corne-wireless-reversible-revB"
+				(path "/ed3a1334-50b0-50c6-96df-570256e9f614"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

@@ -1,0 +1,218 @@
+(footprint "ChocV2_AB_1_5u"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Kailh CPG135301D01 / CPG135001S30; 1.6mm PCB; alternate-face socket pads; one socket only")
+	(property "Reference" "REF**"
+		(at 0 -10 90.001)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "7367a1a6-2a5d-4658-84ed-88342a9c2998")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "ChocV2_AB_1_5u"
+		(at 0 10 90.001)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8561fdf4-34d1-499f-9cf5-a79d4ee8cb85")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 90.001)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3a53dd34-b929-4387-8153-1893065465b7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 90.001)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a0800650-0409-4fa8-9d94-5c7536fcaeaf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -14.2875 -9.525)
+		(end 14.2875 -9.525)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "7ed5ecf8-bc88-45d9-b31c-e760856b6cf6")
+	)
+	(fp_line
+		(start -14.2875 9.525)
+		(end -14.2875 -9.525)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "c952ccd4-779a-4849-b863-8eb3c337cdf8")
+	)
+	(fp_line
+		(start 14.2875 -9.525)
+		(end 14.2875 9.525)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "d192b3d6-2906-4b4c-bc9c-e9c7836e9687")
+	)
+	(fp_line
+		(start 14.2875 9.525)
+		(end -14.2875 9.525)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "c750f59b-21fa-43e4-828d-c845ba773f70")
+	)
+	(fp_poly
+		(pts
+			(xy -4.85 -8.600001) (xy 9.7 -8.6) (xy 9.7 -1) (xy -4.85 -1)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "dc671464-4f5e-5c30-b9ef-dc3974de8d27")
+	)
+	(fp_poly
+		(pts
+			(xy -9.7 -8.6) (xy 4.85 -8.6) (xy 4.85 -1.000001) (xy -9.7 -1)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "142e8709-19c4-5bd0-8484-d3bbc6198983")
+	)
+	(fp_poly
+		(pts
+			(xy -7.5 -7.5) (xy 7.5 -7.5) (xy 7.5 7.5) (xy -7.5 7.5)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.Fab")
+		(uuid "f879673c-6911-5c2c-a9cd-4bc5ee5e0246")
+	)
+	(fp_poly
+		(pts
+			(xy -7.5 -7.5) (xy 7.5 -7.5) (xy 7.5 7.5) (xy -7.5 7.5)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "eb393e01-c2f2-5926-8d9a-6c73ba9aa1e3")
+	)
+	(pad "" np_thru_hole circle
+		(at -5.000001 -3.75)
+		(size 3 3)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "ea7eb2c7-3a3d-4dd2-abb0-24fdfd4daa1f")
+	)
+	(pad "" np_thru_hole oval
+		(at -5 5.15)
+		(size 1.6 2)
+		(drill oval 1.6 2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "ba9cd836-bc49-41dd-be5b-92c6fdb4cf32")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 -5.95)
+		(size 3 3)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "f86c28e4-f65c-4e8b-8513-246c60d13161")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 5 5)
+		(drill 5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "54797d23-dfd8-42ea-bfa8-a29d0fdebe0b")
+	)
+	(pad "" np_thru_hole circle
+		(at 5 -3.75)
+		(size 3 3)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "1d03548b-0aa9-4e0d-8752-7beee3c510dc")
+	)
+	(pad "" np_thru_hole oval
+		(at 5 5.15)
+		(size 1.6 2)
+		(drill oval 1.6 2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "cdb61611-4cf7-48d5-b365-5e2d69fc5bb3")
+	)
+	(pad "1" smd roundrect
+		(at -8.2 -3.749999)
+		(size 2.6 2.6)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.1)
+		(uuid "29d36d22-46a4-4962-90a9-9d56bf7fad96")
+	)
+	(pad "1" smd roundrect
+		(at 8.2 -3.750001)
+		(size 2.6 2.6)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.1)
+		(uuid "23cfdd38-5e38-4312-8e9a-b33ca81dbe69")
+	)
+	(pad "2" smd roundrect
+		(at -3.275 -5.95)
+		(size 2.6 2.6)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0)
+		(chamfer_ratio 0.455)
+		(chamfer bottom_left)
+		(uuid "9c06c50e-7955-4539-9bd9-a24a2ee7d95c")
+	)
+	(pad "2" smd roundrect
+		(at 3.275 -5.95)
+		(size 2.6 2.6)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0)
+		(chamfer_ratio 0.455)
+		(chamfer bottom_right)
+		(uuid "6c882995-7419-45e9-9d91-a9b5647ba12a")
+	)
+	(embedded_fonts no)
+)

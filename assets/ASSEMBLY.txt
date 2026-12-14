@@ -1,0 +1,153 @@
+CORNE WIRELESS / REV B2 / KAILH CHOC V2 RED CPG135301D01
+Engineering prototype. Use B2 files together. The KiCad source directory
+retains its Rev B name. Earlier B PCBs do not clear the hex standoffs.
+
+BEFORE ORDERING
+Print render/fit-check-A4.pdf at actual size and measure the 100 mm scale.
+Compare real Red switches, caps and header selection with the template.
+Open render/choc-v2.html locally for a rotatable exploded view; the static
+illustration is render/choc-v2.png. Download both, not the GitHub HTML preview.
+Models are for assembly orientation, not proof of clip fit or clearances.
+
+ORDER FOR ONE 42-KEY KEYBOARD
+  2 x gerbers/B2-pcb-1.6mm.zip: identical bare 2-layer FR4 boards, 1.6 mm,
+      1 oz, both masks and silks, flat ENIG preferred, tent vias both sides.
+  2 x gerbers/B2-bottom-1.6mm.zip: identical unplated FR4 base plates.
+      This ZIP is profile only. Alternatively use plates/bottom.dxf with
+      cutter compensation, or plates/bottom.step or bottom.stl. No copper.
+  2 x gerbers/B2-top-1.2mm.zip: identical flat unplated FR4 switch plates,
+      profile only. Alternatively use plates/top.dxf, top.step or top.stl.
+      The controller and reset stay exposed. Flip one plate for the right.
+ 10 x supports/collar-for-8mm.stl: insulating collars, five per hand.
+      STEP also available. Nominal 5.0 ID, 6.0 OD, 5.1 high, wall 0.5 mm.
+      The 6 mm alternative is for the thinner, no-underboard-cell build.
+
+Use mm, 100% scale. Use nonconductive, non-carbon-filled material. Confirm
+that the process can hold the 1.2 mm deck flat and resolve the 0.5 mm
+collar walls and switch openings. Test one collar and one switch opening
+before the full order. For cut plates use tool compensation. Do not mirror
+the manufacturing files; flip the physical parts after making them.
+
+Review the fabricator's CAM preview before approving. Each main PCB should
+be about 137.8 x 94.42 mm. There are 112 plated 0.30 mm vias, 48 plated
+1.05 mm header holes, 63 nonplated 3 mm holes, 21 nonplated 5 mm holes,
+and 42 nonplated 1.6 x 2.0 mm routed slots (0.4 mm cutter travel). The
+five 5.1 mm PCB standoff passages are in the profile, NOT the drill files.
+Confirm slots are not converted to circles or plated. Ask the fab to
+confirm finished 3 mm bores fit your measured socket bosses. Nominal
+diametral allowance may be only 0.05 mm at maximum boss size.
+Each plate has five 2.2 mm screw holes. Top: 21 openings 14.1 mm square,
+inside radius 0.4 mm. Verify opening sizes and controller clearance.
+
+HARDWARE FIT GATES - CHECK THE ACTUAL PARTS
+M2 specifies thread, not body width or head size. Model assumes M2 x 0.4
+female/female nickel-plated brass hex posts 4.0 mm across flats (4.62 mm
+across corners) and 4.0 mm diameter x 1.2 mm high Phillips round heads.
+Measure the widest corners, not flats: target <=4.7 mm, and confirm free
+fit through BOTH the finished 5.1 mm PCB and 5.0 mm collar without force.
+Measure 3 mm screw length from under the head. Confirm the head seats on
+the plate, clears the switch flanges and does not catch any fully pressed
+caps. Thread engagement is nominally 1.8 mm at top and 1.4 mm at bottom
+before chamfers. Verify actual threads hold; do not overtighten plastic.
+
+PER HALF
+  21 x Red CPG135301D01 and 21 x Kailh Choc CPG135001S30 sockets (not MX)
+  20 x 1u and 1 x centered 1.5u low-profile MX-cross caps (SW21)
+  21 x 1N4148W SOD-123, 1 x TS-1088R-02026 reset (SW43)
+   1 x nice!nano v2, two 12-position 2.54 mm round-pin socket strips,
+       matching pins sized for the module and 1.05 mm finished carrier holes
+   1 x protected single-cell 3.7 V LiPo compatible with the controller
+   5 x 8 mm M2 female/female posts, 10 x M2 x 3 mm round head screws,
+       5 x insulating collars for 8 mm. No nuts. For the pair this uses
+       all 20 screws and 10 of the 15 long posts. Keep the short ones spare.
+
+HAND ASSEMBLY ONLY
+                     Left half             Right half
+  Key / MCU / reset  Front, LEFT / A       Back, RIGHT / B
+  Socket / diode     Back                  Front
+  Header pads        1-24                  101-124
+  ZMK nice_nano_v2   corne_left            corne_right
+
+1. Flip the bare PCB and both flat plates for the right hand.
+   Looking down at the KEY side with USB away from you, count the four
+   vertical header columns from the left. Fit columns 1 and 3 ONLY, inside
+   the two silk boxes, 15.24 mm apart. Columns 2 and 4 stay empty. Compare
+   to the filled holes on the fit sheet. The wrong pair can short 3V3 to
+   ground. Do not power the controller until the orientation is verified.
+2. Hand-solder sockets and diodes on the OPPOSITE face to the keys.
+   Match each cathode stripe to its local bar. Keep alternate pads bare.
+   The board intentionally has no paste apertures. Verify solder joints,
+   diode direction and socket seating before covering the underside.
+3. Fit reset and headers on the key side. Controller components face up,
+   USB at the top. The two battery holes do not go in the headers.
+   With controller removed, verify reset shorts RST to ground only while
+   pressed, and the selected VCC position is not shorted to ground.
+4. Test the mechanical stack loose first. Nominal stack, top to bottom:
+      1.2 mm deck / 1.3 mm gap / 1.6 mm PCB / 5.1 mm gap / 1.6 mm base.
+   The 8 mm metal posts span ONLY the inside faces of the two plates.
+   They pass freely through the PCB; the collars sit around them BELOW
+   the PCB, not above or between the post ends and plates. Secure posts
+   to the top plate with five screws, then pass the posts through
+   the PCB with the controller in the open bay. Dry-fit collars and
+   base. Confirm the PCB rests on all five collars with switches seated.
+   Adjust collar height for real tolerances; never pull a bowed PCB flat
+   with the screws. For 6 mm posts use the 3.1 mm high alternative collars
+   and no cell in the lower gap. Do not mix lengths on the same hand.
+5. Support each socket directly from behind while inserting switches
+   through the top plate before fitting the base. Check pins first. Fit
+   the collars and base with five more screws. Use feet taller than the
+   bottom heads. Check both thumbs and the four top screws under the cap
+   envelopes at full travel. Fit the long cap along the SW21 outline.
+   Verify key return, retention, USB plug and reset access.
+6. Test each controller over USB without a cell first. Stock ZMK Corne
+   COL2ROW, rows D4/5/6/7, outer-to-inner D21/20/19/18/15/14. Use the
+   matching shield under firmware/build.yaml. Left central. No TRRS.
+7. Battery goes directly to the module's B+ and B- per its documentation,
+   not to the header pads. No carrier charging circuit or power switch.
+   Reset is not a disconnect. Check polarity and allowable charge current.
+   Allow for cell protection board, leads, insulation and expansion.
+   The 8 mm build shows a 12 x 30 x 3 mm example on the inside of the
+   bottom plate, centered below the populated controller with leads toward
+   USB. Use insulating retention tape and strain relief. Route insulated
+   wires around the smooth outer PCB edge near the open USB end, away
+   from screw heads, standoffs and sharp solder tails. Protect the edge.
+   Measure the actual worst-case vertical stack: 5.1 mm less cell, tape,
+   barrier, solder projections, tolerances and required expansion room.
+   The 3 mm example plus 0.2 mm tape leaves only 1.9 mm BEFORE the other
+   allowances. Check with an inert dummy first. Do not use the battery
+   for PCB support or close the assembly on a tight or unprotected cell.
+   Keep the antenna clear and test BLE with the final stack.
+
+CAP CLEARANCE
+Measured outside skirts, not key pitch. At 18.5 x 18.5 mm and a centered
+28 x 18.5 mm thumb the closest gap is 0.55 mm; SW20/SW21 have 0.606 mm.
+19.05 mm square skirts touch. The check does not model wobble, offset
+stems, switch travel, bottom-out height or manufacturing tolerances.
+Run in the corne-wireless-reversible-revB source folder with Python,
+sexpdata and shapely >= 2:
+  python check_caps.py 18.5 18.5 28 --margin 0.5
+  python ..\verify_matrix.py corne-wireless-reversible-revB.kicad_pcb
+
+REFERENCES
+https://github.com/keyboardio/keyswitch_documentation/blob/master/datasheets/Kailh/CPG135301D01.pdf
+https://github.com/keyboardio/keyswitch_documentation/blob/master/datasheets/Kailh/CPG135301D01-2.pdf
+The first pattern calls for a 1.6 mm round opening; the second a 1.5 x
+2.0 mm slot. Rev B uses a mirrored 1.6 x 2.0 mm slot enclosing both.
+https://github.com/ai03-2725/MX_V2/blob/main/3D/Kailh-Choc-Socket-CPG135001S30.step
+Socket STEP adapted for the illustration and demo; MIT notice in demo.
+render/keyboard.html is an offline full keyboard viewer. The assembled
+image is render/keyboard.png. Controller, battery, spacers, finishes and
+switch internals are illustrative. Hardware is not a printable assembly.
+KLP Lame keycaps by braindefender, MX stem / MX size. Meshes simplified,
+oriented and colored for this visualization. Keyboard renders and adapted
+keycap geometry are licensed under CC BY-SA 4.0:
+https://github.com/braindefender/KLP-Lame-Keycaps/tree/3caf62e1c61e7dacdc04fd7d99e9c9c829dc0945
+https://creativecommons.org/licenses/by-sa/4.0/
+Based on foostan Corne Chocolate v4.1, CC BY 4.0:
+https://github.com/foostan/crkbd/tree/v4.1
+https://creativecommons.org/licenses/by/4.0/
+Adapted 3x6 geometry, plate outline and local reversible footprints;
+replaced panel electronics with a wireless matrix. Rev B changes the
+controller edge, mounting system, key guide slots, top thickness, header
+legends and assembly layers. B2 aligns the thumb edge and changes mounting
+passages and supports. See the source folder licenses.
