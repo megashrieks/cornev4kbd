@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corne B2 | Plate finishes</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:32px 4vw;max-width:1340px;background:#faf9f6;color:#202525;font:16px/1.5 system-ui,sans-serif}
+header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header,footer{font-size:13px}
+header{letter-spacing:.13em;font-weight:650;border-bottom:1px solid #cbcfc9;padding-bottom:14px}
+a{color:#23655e;letter-spacing:0}
+h1{font:normal clamp(36px,5vw,64px)/1.1 Georgia,serif;letter-spacing:-.04em;margin:26px 0 8px}
+p{margin:0;color:#525a59}
+nav{margin:22px 0 16px}
+nav>div{display:flex;padding:4px;background:#e7eae6;border-radius:30px}
+button{cursor:pointer;font:inherit;color:inherit;border:0;background:none}
+nav button{padding:8px 15px;border-radius:26px;font-size:14px;font-weight:550}
+button[aria-pressed=true]{background:#183e3b;color:white}
+small{color:#56605e}
+main{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+article{background:white;border:1px solid #dedfdb;border-radius:18px;overflow:hidden}
+.image{display:block;width:100%;aspect-ratio:40/27;background-image:var(--sheet);background-size:200% 200%;background-position:var(--pos);cursor:zoom-in}
+.image:focus-visible{outline-offset:-5px}
+section{padding:15px 20px 20px}
+h2{font-size:19px;letter-spacing:-.02em;margin:0 0 4px}
+h2 span{font:14px monospace;color:#687675;margin-right:12px}
+section p,aside{font-size:14px}
+aside{border-left:3px solid #b89555;margin:24px 0;padding:2px 15px}
+dialog{border:0;border-radius:16px;padding:0;width:min(94vw,128vh);background:#fff}
+dialog::backdrop{background:#101918db}
+dialog button{position:absolute;right:12px;top:12px;background:#fff;border-radius:24px;padding:6px 15px}
+dialog .image{cursor:default}
+dialog h2{padding:12px 20px}
+@media(max-width:720px){main{grid-template-columns:1fr}nav button{padding:8px 10px}body{padding-top:20px}}
+</style>
+<header>CORNE &nbsp; / &nbsp; B2 &nbsp; &middot; &nbsp; MATERIAL STUDY <a href="keyboard.html">Interactive B2 viewer &nearr;</a></header>
+<h1>Four finishes, one keyboard.</h1>
+<p>Black Pebble keys, a black PCB and a 1.2 mm matte black FR4 top plate. Only the 1.6 mm base changes.</p>
+<nav aria-label="Viewing angle">
+  <div>
+    <button data-view="separated" aria-pressed="true">Separated</button>
+    <button data-view="assembled" aria-pressed="false">Assembled</button>
+    <button data-view="underside" aria-pressed="false">Underside</button>
+  </div>
+  <small>Left half shown &nbsp; / &nbsp; Select an image to enlarge</small>
+</nav>
+<main>
+  <article style="--pos:0% 0%">
+    <button class="image" aria-label="Enlarge black anodised aluminium"></button>
+    <section><h2><span>01</span>Black anodised aluminium</h2>
+    <p>A bead-blasted finish catches the light along the edge. More rigid than plastic, lighter than brass.</p></section>
+  </article>
+  <article style="--pos:100% 0%">
+    <button class="image" aria-label="Enlarge brushed brass"></button>
+    <section><h2><span>02</span>Brushed brass</h2>
+    <p>A narrow gold line frames the black keys. The heaviest option, with a clear coat to slow tarnishing.</p></section>
+  </article>
+  <article style="--pos:0% 100%">
+    <button class="image" aria-label="Enlarge frosted polycarbonate"></button>
+    <section><h2><span>03</span>Frosted polycarbonate</h2>
+    <p>A translucent edge softens the contrast. Turn it over to see how the hardware shows through.</p></section>
+  </article>
+  <article style="--pos:100% 100%">
+    <button class="image" aria-label="Enlarge matte black FR4"></button>
+    <section><h2><span>04</span>Matte black FR4</h2>
+    <p>Matching top and bottom plates. Choose copper-free black-core laminate for the dark cut edges shown here.</p></section>
+  </article>
+</main>
+<aside><strong>For the first build, choose copper-free FR4.</strong> These are simulated finishes, not manufacturing drawings. Metal bases need insulation, battery clearance and antenna checks before fabrication.</aside>
+<footer>Corne B2 &nbsp; / &nbsp; Pebble MX <a href="../ASSEMBLY.txt">Design credits &amp; assembly notes</a></footer>
+<dialog aria-labelledby="caption"><button autofocus>Close &times;</button><div class="image"></div><h2 id="caption"></h2></dialog>
+<script>
+const views = document.querySelectorAll('[data-view]');
+function select(button) {
+  document.body.style.setProperty('--sheet', `url("materials-${button.dataset.view}.webp")`);
+  views.forEach(item => item.setAttribute('aria-pressed', item === button));
+}
+views.forEach(button => button.onclick = () => select(button));
+select(views[0]);
+const dialog = document.querySelector('dialog');
+dialog.querySelector('button').onclick = () => dialog.close();
+for (const card of document.querySelectorAll('article')) {
+  card.querySelector('button').onclick = () => {
+    dialog.style.setProperty('--pos', card.style.getPropertyValue('--pos'));
+    dialog.querySelector('h2').textContent = card.querySelector('h2').lastChild.textContent;
+    dialog.showModal();
+  };
+}
+</script>
+</html>

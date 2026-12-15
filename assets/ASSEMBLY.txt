@@ -138,10 +138,9 @@ Socket STEP adapted for the illustration and demo; MIT notice in demo.
 render/keyboard.html is an offline full keyboard viewer. The assembled
 image is render/keyboard.png. Controller, battery, spacers, finishes and
 switch internals are illustrative. Hardware is not a printable assembly.
-KLP Lame keycaps by braindefender, MX stem / MX size. Meshes simplified,
-oriented and colored for this visualization. Keyboard renders and adapted
-keycap geometry are licensed under CC BY-SA 4.0:
-https://github.com/braindefender/KLP-Lame-Keycaps/tree/3caf62e1c61e7dacdc04fd7d99e9c9c829dc0945
+Pebble MX keycaps are simplified from the standard, homing and thumb
+STLs in keycaps/ for display. Use the original files for printing.
+Keyboard renders are licensed under CC BY-SA 4.0:
 https://creativecommons.org/licenses/by-sa/4.0/
 Based on foostan Corne Chocolate v4.1, CC BY 4.0:
 https://github.com/foostan/crkbd/tree/v4.1

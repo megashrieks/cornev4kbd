@@ -10,10 +10,12 @@ with your actual parts before ordering the full set.
 [Download the printable set](assets/B2-printable-8mm.zip) |
 [Assembly specifications](assets/ASSEMBLY.txt) |
 [Full 3D viewer](assets/render/keyboard.html) |
+[Compare plate finishes](assets/render/materials.html) |
 [Single-key viewer](assets/render/choc-v2.html)
 
 Download the repo and open the HTML files locally in a WebGL browser.
-In the full viewer, select **Mounts** to see the support collars in gold.
+The full viewer shows black [Pebble keycaps](assets/keycaps/pebble.png): 38 standard,
+two homing keys and two 1.5u thumbs. Select **Mounts** to see the support collars in gold.
 
 ## 1. Check the fit
 
@@ -135,5 +137,5 @@ can short the controller supply to ground.
 5. Fit optional rubber feet taller than the lower screw heads. Pair the left half with your computer over Bluetooth and test both halves without USB.
 
 See [assembly notes and credits](assets/ASSEMBLY.txt) for detailed tolerances,
-source drawings, KLP Lamé keycap attribution and licensing. The [KiCad source](corne-wireless-reversible-revB)
+source drawings and licensing. The [KiCad source](corne-wireless-reversible-revB)
 retains the Rev B directory name; use the **B2** fabrication files above.
