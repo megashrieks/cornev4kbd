@@ -5,7 +5,7 @@ nice!nano v2 controllers, flat reversible plates and **8 mm M2 standoffs**.
 This is a prototype. Check one switch, one collar and the battery space
 with your actual parts before ordering the full set.
 
-![Assembled keyboard with exposed controllers](assets/render/keyboard.png)
+![Corne B2 with black Pebble keycaps and black PCBs](assets/render/keyboard-black.png)
 
 [Download the printable set](assets/B2-printable-8mm.zip) |
 [Assembly specifications](assets/ASSEMBLY.txt) |
@@ -28,7 +28,8 @@ two homing keys and two 1.5u thumbs. Select **Mounts** to see the support collar
 
 Order **two copies of the [B2 PCB Gerber ZIP](assets/gerbers/B2-pcb-1.6mm.zip)**.
 Select 1.6 mm, two-layer FR4, 1 oz copper, mask and silkscreen on both
-sides. Check that the manufacturer's preview shows the five 5.1 mm mounting
+sides. Choose black solder mask and white silkscreen to match the renders.
+Check that the manufacturer's preview shows the five 5.1 mm mounting
 holes and 42 unplated guide slots per board. Do not mirror the design.
 
 For printed plates, unzip the [8 mm print pack](assets/B2-printable-8mm.zip).
@@ -98,7 +99,7 @@ can short the controller supply to ground.
 
 ## 6. Assemble the plates and collars
 
-![Exploded keyboard showing the gold support collars below the PCB](assets/render/keyboard-exploded.png)
+![Exploded keyboard with black Pebble keycaps and black PCBs](assets/render/keyboard-black-exploded.png)
 
 ```text
        M2 x 3 mm screw

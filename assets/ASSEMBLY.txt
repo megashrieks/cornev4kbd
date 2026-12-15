@@ -136,7 +136,7 @@ The first pattern calls for a 1.6 mm round opening; the second a 1.5 x
 https://github.com/ai03-2725/MX_V2/blob/main/3D/Kailh-Choc-Socket-CPG135001S30.step
 Socket STEP adapted for the illustration and demo; MIT notice in demo.
 render/keyboard.html is an offline full keyboard viewer. The assembled
-image is render/keyboard.png. Controller, battery, spacers, finishes and
+image is render/keyboard-black.png. Controller, battery, spacers, finishes and
 switch internals are illustrative. Hardware is not a printable assembly.
 Pebble MX keycaps are simplified from the standard, homing and thumb
 STLs in keycaps/ for display. Use the original files for printing.
