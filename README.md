@@ -30,7 +30,8 @@ Choose one ZIP matching your best-fitting calibration cap. The dot count in
 the filename identifies the socket width; the finished caps have no ID dots.
 For blank sets, order the quantities in the filenames (38 + 2 + 2).
 For QWERTY, order one of each of the 42 files. Only A-Z and the five punctuation
-keys have small upper-left recesses (base and Shift symbols side by side).
+keys are engraved. Letters stay at the top left. On punctuation keys,
+the Shift symbol sits above the unshifted character.
 All other keys, including the six thumbs, are blank.
 The preview highlights the engravings for clarity;
 a single-colour print needs separate paint fill for contrasting text.

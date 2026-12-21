@@ -109,8 +109,10 @@ python -B assets/keycaps/sets.py
   retention, powder removal and thin walls with the actual print service.
 - `sets.py`: one folder per fit, two ZIPs per folder. Blank = 3 models,
   order 38/2/2. QWERTY = 42 files, one each. Only A-Z and five paired
-  punctuation caps are engraved; modifiers and thumbs blank. Small upper-left
-  recesses have solid floors at Z=4.90 mm, not raised or shine-through.
+  punctuation caps are engraved; modifiers and thumbs blank. Letters and Shift
+  symbols are upper left with a 2.4 mm left inset. Base punctuation sits
+  1.5 mm below the horizontal midline, centred under its Shift glyph.
+  Recesses have solid floors at Z=4.90 mm, not raised or shine-through.
   Do not scale the whole part to tune fit. Preserve the existing dotted tests.
 - Validate ZIP integrity, read STEP files back as one valid solid apiece,
   section at Z=1 mm for slot width and Z=3.75 mm for absence of ID dots.

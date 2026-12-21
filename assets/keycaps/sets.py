@@ -21,18 +21,19 @@ BLANKS = ("1u-qty38", "1u-homing-qty2", "1.5u-thumb-qty2")
 
 
 def engraved(blank, name):
-    x = -6.6
-    for char in PUNCT.get(name, name):
+    # Punctuation pairs are stored base first, but printed with Shift above.
+    for lower, char in enumerate(reversed(PUNCT.get(name, name))):
         size = 5.5 if char in ".,'\"" else 3.1
         shape = cq.Workplane("XY").text(char, size, 2, font="Arial", kind="bold",
                                         combine=False).val()
         box = shape.BoundingBox()
-        # Keep both symbols in the upper left, unshifted first.
-        stamp = shape.translate((x - box.xmin, 6.6 - box.ymax, 4.90))
+        if not lower:
+            center_x = -6.6 + box.xlen / 2
+        y = -1.5 - box.center.y if lower else 6.6 - box.ymax
+        stamp = shape.translate((center_x - box.center.x, y, 4.90))
         result = blank.cut(stamp)
         assert result.val().Volume() < blank.val().Volume() - 0.1, name
         blank = result
-        x += box.xlen + 1.0
     return blank
 
 

@@ -51,8 +51,11 @@ If the vendor merges identical blank models, use the totals below.
 | Blank 1.5u: Space, Enter | 2 |
 | **Total** | **42** |
 
-The small upper-left legends are recessed, not cut through. On a US QWERTY
-layout the left mark is the base character and the right mark is Shift:
+The legends are recessed, not cut through. On a US QWERTY layout the
+top-left mark is the Shift symbol. The base character is centred directly
+under it, 1.5 mm below the key's midline:
+
+![The five punctuation keys with Shift legends above](punctuation.png)
 
 | File | Base | Shift |
 |---|---|---|
