@@ -1,13 +1,14 @@
 # Corne Wireless B2 - build guide
 
 Build one 42-key wireless split keyboard with Kailh Choc V2 Reds, two
-nice!nano v2 controllers, flat reversible plates and **8 mm M2 standoffs**.
+nice!nano v2 controllers and flat reversible plates. Choose the **8 mm
+battery build** or the **6 mm slim USB-powered build** below.
 This is a prototype. Check one switch, one collar and the battery space
 with your actual parts before ordering the full set.
 
 ![Corne B2 with black Pebble keycaps and black PCBs](assets/render/keyboard-black.png)
 
-[Plate and collar print pack](assets/B2-printable-8mm.zip) |
+[8 mm plate and collar print pack](assets/B2-printable-8mm.zip) |
 [PCB Gerbers](assets/gerbers/B2-pcb-1.6mm.zip) |
 [Assembly specifications](assets/ASSEMBLY.txt) |
 [Full 3D viewer](assets/render/keyboard.html) |
@@ -36,11 +37,48 @@ All other keys, including the six thumbs, are blank.
 The preview highlights the engravings for clarity;
 a single-colour print needs separate paint fill for contrasting text.
 
+## Choose your configuration
+
+Both builds use the same B2 PCBs, plates, switches, firmware and 20 M2 x 3 mm
+screws. The threaded standoff connects the plates. The printed collar slides
+over it **below the PCB** to support the board. You need both parts.
+
+| For both halves | 8 mm - battery build (default) | 6 mm - slim USB build |
+| --- | --- | --- |
+| Female-to-female hex standoffs | 10 x M2 x 8 mm | 10 x M2 x 6 mm |
+| Printed collars (5 per half) | 10 x 5.1 mm tall | 10 x 3.1 mm tall |
+| Single collar to order | [STEP](assets/supports/collar-for-8mm.step) / [STL](assets/supports/collar-for-8mm.stl) | [STEP](assets/supports/collar-for-6mm.step) / [STL](assets/supports/collar-for-6mm.stl) |
+| Nominal gap below PCB | 5.1 mm | 3.1 mm |
+| Outside plate to outside plate, excluding screws and feet | 10.8 mm | 8.8 mm |
+| Power | One protected cell per half after fit checks | USB power to each half; no cell below PCB |
+
+### 8 mm: battery build
+
+Use the [8 mm print pack](assets/B2-printable-8mm.zip) in section 2 or
+order ten single 8 mm collars, not both. Follow sections 1-7 on USB first.
+Before buying cells, check the available space with a dummy as described in
+section 8. The 5.1 mm gap is **not** the maximum battery thickness.
+
+### 6 mm: slim USB build
+
+Use the same plates, but **skip the collar batch in the ZIP**. Order ten
+[3.1 mm collars](assets/supports/collar-for-6mm.step) instead. Follow
+sections 1-7. Before tightening the base, check clearance under the sockets,
+diodes, header pins and solder joints. If anything touches, stop; do not
+force the base closed. Fit feet taller than the bottom screw heads.
+
+Skip section 8. Power both halves via USB; the halves still communicate
+wirelessly. No alternate battery location has been verified for this build.
+
+**Trying both heights?** Order ten collars of each height. Disconnect power
+and remove any under-board battery before switching to 6 mm. Swap all ten
+posts and collars together, reuse the screws and repeat the dry-fit checks.
+
 ## 1. Check the fit
 
 1. Print the [two-page A4 template](assets/render/fit-check-A4.pdf) at **100% / Actual size**. The calibration line must measure 100 mm.
 2. Measure a standoff across its **widest corners**, not the flats. Target 4.7 mm or less. The M2 designation describes the thread, not the outside width.
-3. Print [one test collar](assets/supports/collar-for-8mm.stl) upright, with the hole vertical. It should slide freely over the standoff without forcing it. Check the slicer preview for a continuous 0.5 mm wall.
+3. Print one test collar from the selected column above. Use nonconductive plastic such as unfilled PA12 nylon. Confirm the printer can resolve a continuous 0.5 mm wall. The 5 mm bore should slide freely over the post; the 6 mm outside diameter should support the PCB.
 4. Check that a switch clips into a 14.1 mm square opening in a 1.2 mm test plate. Test the keycap through its full travel beside a screw head. The drawing assumes a 4 mm diameter, 1.2 mm high head; measure yours.
 
 ## 2. Order the PCBs and make the mechanical parts
@@ -58,7 +96,7 @@ Use millimeters, 100% scale and nonconductive plastic. Lay the plates flat.
 | --- | ---: | --- |
 | `top-print-2.stl` | 2 | Two 1.2 mm switch plates |
 | `bottom-print-2.stl` | 2 | Two 1.6 mm bases |
-| `collars-for-8mm-10pcs-print-1.stl` | 1 | Ten separate 5.1 mm tall collars, five per half |
+| `collars-for-8mm-10pcs-print-1.stl` | 1 for 8 mm only | Ten separate 5.1 mm tall collars, five per half |
 
 **Print the collar batch once, not ten times.** If ordering from a service
 that requires one part per file, use the [single collar](assets/supports/collar-for-8mm.stl)
@@ -81,12 +119,10 @@ need the ten insulating collars. Do not use metal or copper-clad plates.
 | 2 | `TS-1088R-02026` reset buttons |
 | 2 | nice!nano v2 controllers |
 | 4 + 48 | 12-position round-pin socket strips and matching pins, 2.54 mm pitch |
-| 10 | M2 x 8 mm female-to-female hex standoffs |
+| 10 | M2 female-to-female hex standoffs, all 8 mm or all 6 mm |
+| 10 | Insulating collars matching the chosen standoffs, from section 2 or the table above |
 | 20 | M2 x 3 mm Phillips screws, two per standoff; no nuts |
-| 2 | Compatible protected single-cell 3.7 V LiPos, plus insulation and strain relief |
-
-Keep the 6 mm posts aside. Their [shorter collars](assets/supports/collar-for-6mm.stl)
-are for a different stack **without a battery below the PCB**. Never mix lengths.
+| 2 | Battery build only: compatible protected single-cell 3.7 V LiPos, plus insulation and strain relief |
 
 Have a soldering iron, solder, flux, tweezers, multimeter, Phillips driver,
 calipers and a USB-C data cable ready.
@@ -127,12 +163,12 @@ can short the controller supply to ground.
                #               1.3 mm gap
   -------------#-------------  PCB (1.6 mm), post passes through
               [#]              Insulating collar around the post
-              [#]              5.1 mm gap below PCB
+              [#]              5.1 mm (8 mm post) or 3.1 mm (6 mm post)
   =============|=============  Bottom plate (1.6 mm)
                |
        M2 x 3 mm screw
 
-  # = one 8 mm threaded metal standoff between the two plates
+  # = one threaded metal standoff between the two plates
 ```
 
 1. Attach five standoffs to the underside of each top plate using five screws from above. Leave them slightly loose for alignment.
@@ -148,7 +184,7 @@ can short the controller supply to ground.
 2. Connect one controller at a time with a USB data cable. Double-tap reset to enter its UF2 bootloader, then copy the matching left or right `.uf2` to the mounted drive.
 3. Power both halves via USB and reset them together to pair. The left half is central. Test all 42 keys and combinations across both hands before adding batteries.
 
-## 8. Fit the batteries and finish
+## 8. Fit the batteries and finish (8 mm only)
 
 1. Disconnect USB. Remove the base, keeping the collars in place. Check the [underside layout](assets/render/keyboard-underside.png) with an inert dummy matching the actual protected cell and leads.
 2. The available gap is **5.1 mm**, not the maximum cell thickness. Account for tape, insulation, solder tails, manufacturing tolerances and expansion. The pictured 12 x 30 x 3 mm cell is illustrative. Do not clamp a cell or use it as PCB support.

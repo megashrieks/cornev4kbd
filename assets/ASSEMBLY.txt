@@ -18,9 +18,11 @@ ORDER FOR ONE 42-KEY KEYBOARD
   2 x gerbers/B2-top-1.2mm.zip: identical flat unplated FR4 switch plates,
       profile only. Alternatively use plates/top.dxf, top.step or top.stl.
       The controller and reset stay exposed. Flip one plate for the right.
- 10 x supports/collar-for-8mm.stl: insulating collars, five per hand.
-      STEP also available. Nominal 5.0 ID, 6.0 OD, 5.1 high, wall 0.5 mm.
-      The 6 mm alternative is for the thinner, no-underboard-cell build.
+ 10 x insulating collars, five per hand. Choose ONE matching set:
+      8 mm battery build: supports/collar-for-8mm.stl (5.1 mm high).
+      6 mm USB build: supports/collar-for-6mm.stl (3.1 mm high).
+      Both: STEP also available. 5.0 ID, 6.0 OD, wall 0.5 mm.
+      The collar batch in B2-printable-8mm.zip is for 8 mm posts only.
 
 Use mm, 100% scale. Use nonconductive, non-carbon-filled material. Confirm
 that the process can hold the 1.2 mm deck flat and resolve the 0.5 mm
@@ -56,10 +58,9 @@ PER HALF
   21 x 1N4148W SOD-123, 1 x TS-1088R-02026 reset (SW43)
    1 x nice!nano v2, two 12-position 2.54 mm round-pin socket strips,
        matching pins sized for the module and 1.05 mm finished carrier holes
-   1 x protected single-cell 3.7 V LiPo compatible with the controller
-   5 x 8 mm M2 female/female posts, 10 x M2 x 3 mm round head screws,
-       5 x insulating collars for 8 mm. No nuts. For the pair this uses
-       all 20 screws and 10 of the 15 long posts. Keep the short ones spare.
+   1 x compatible protected single-cell 3.7 V LiPo (8 mm battery build only)
+   5 x M2 female/female posts of the chosen length, 5 x matching collars,
+        10 x M2 x 3 mm round head screws. No nuts.
 
 HAND ASSEMBLY ONLY
                      Left half             Right half
@@ -83,8 +84,9 @@ HAND ASSEMBLY ONLY
    With controller removed, verify reset shorts RST to ground only while
    pressed, and the selected VCC position is not shorted to ground.
 4. Test the mechanical stack loose first. Nominal stack, top to bottom:
-      1.2 mm deck / 1.3 mm gap / 1.6 mm PCB / 5.1 mm gap / 1.6 mm base.
-   The 8 mm metal posts span ONLY the inside faces of the two plates.
+      1.2 mm deck / 1.3 mm gap / 1.6 mm PCB / lower gap / 1.6 mm base.
+   Lower gap: 5.1 mm with 8 mm posts or 3.1 mm with 6 mm posts.
+   The metal posts span ONLY the inside faces of the two plates.
    They pass freely through the PCB; the collars sit around them BELOW
    the PCB, not above or between the post ends and plates. Secure posts
    to the top plate with five screws, then pass the posts through
@@ -102,7 +104,9 @@ HAND ASSEMBLY ONLY
 6. Test each controller over USB without a cell first. Stock ZMK Corne
    COL2ROW, rows D4/5/6/7, outer-to-inner D21/20/19/18/15/14. Use the
    matching shield under firmware/build.yaml. Left central. No TRRS.
-7. Battery goes directly to the module's B+ and B- per its documentation,
+   For 6 mm posts, check underside clearance and power both halves via
+   USB. Stop here; no battery location is verified for the slim build.
+7. 8 mm only: connect the cell to module B+ and B- per its documentation,
    not to the header pads. No carrier charging circuit or power switch.
    Reset is not a disconnect. Check polarity and allowable charge current.
    Allow for cell protection board, leads, insulation and expansion.

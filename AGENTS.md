@@ -46,8 +46,9 @@ acceptance. Update this file if hardware, validated results or workflows change.
 - Five M2 x 8 mm female/female posts per half pass through the PCB. Use
   M2 x 3 mm screws from both ends, 20 total; no nuts. Measure post corners
   (target <=4.7 mm) and screw heads. One nonconductive collar per post under
-  PCB: 5.0 ID, 6.0 OD, 5.1 high, 0.5 wall, all mm. The 6 mm post variant
-  is not for the battery-under-PCB build.
+  PCB: 5.0 ID, 6.0 OD, 5.1 high, 0.5 wall, all mm. For the slim USB
+  alternative use 6 mm posts and 3.1 mm high collars instead. Power both
+  halves via USB; no cell under the PCB. The print pack is for 8 mm only.
 - Stack in mm: 1.2 deck / 1.3 gap / 1.6 PCB / 5.1 gap / 1.6 base.
   The gap is not allowable battery thickness. Test an inert dummy including
   tape, lead routing, insulation, solder tails, tolerances and expansion room.
