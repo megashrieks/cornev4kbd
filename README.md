@@ -7,7 +7,8 @@ with your actual parts before ordering the full set.
 
 ![Corne B2 with black Pebble keycaps and black PCBs](assets/render/keyboard-black.png)
 
-[Download the printable set](assets/B2-printable-8mm.zip) |
+[Plate and collar print pack](assets/B2-printable-8mm.zip) |
+[PCB Gerbers](assets/gerbers/B2-pcb-1.6mm.zip) |
 [Assembly specifications](assets/ASSEMBLY.txt) |
 [Full 3D viewer](assets/render/keyboard.html) |
 [Compare plate finishes](assets/render/materials.html) |
@@ -16,6 +17,23 @@ with your actual parts before ordering the full set.
 Download the repo and open the HTML files locally in a WebGL browser.
 The full viewer shows black [Pebble keycaps](assets/keycaps/pebble.png): 38 standard,
 two homing keys and two 1.5u thumbs. Select **Mounts** to see the support collars in gold.
+
+## Pebble keycaps
+
+![Blank and QWERTY Pebble sets with paired punctuation](assets/keycaps/sets/preview.png)
+
+[Calibration pack](assets/pebble-17-step.zip) |
+[Inspect each keycap](assets/keycaps/sets/individual.png) |
+[Choose a socket size and order a set](assets/keycaps/sets/README.md)
+
+Choose one ZIP matching your best-fitting calibration cap. The dot count in
+the filename identifies the socket width; the finished caps have no ID dots.
+For blank sets, order the quantities in the filenames (38 + 2 + 2).
+For QWERTY, order one of each of the 42 files. Only A-Z and the five punctuation
+keys have small upper-left recesses (base and Shift symbols side by side).
+All other keys, including the six thumbs, are blank.
+The preview highlights the engravings for clarity;
+a single-colour print needs separate paint fill for contrasting text.
 
 ## 1. Check the fit
 
@@ -140,3 +158,5 @@ can short the controller supply to ground.
 See [assembly notes and credits](assets/ASSEMBLY.txt) for detailed tolerances,
 source drawings and licensing. The [KiCad source](corne-wireless-reversible-revB)
 retains the Rev B directory name; use the **B2** fabrication files above.
+For design decisions, regeneration commands and outstanding prototype checks,
+see the [engineering handoff](AGENTS.md).
