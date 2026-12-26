@@ -3,7 +3,7 @@
 Start with [the build guide](README.md), [fabrication notes](assets/ASSEMBLY.txt)
 and [the keycap ordering guide](assets/keycaps/sets/README.md). Check the current
 branch, working tree and recent commits before editing. Preserve local changes.
-These are the project decisions as of 2026-12-21, not a record of physical
+These are the project decisions as of 2026-12-25, not a record of full physical
 acceptance. Update this file if hardware, validated results or workflows change.
 
 ## What is current
@@ -99,29 +99,34 @@ python -B assets/keycaps/calibration.py
 python -B assets/keycaps/sets.py
 ```
 
-- `pebble.py`: common CAD and default C-size blank STEP/STL. 18 x 18 mm 1u,
+- `pebble.py`: common CAD and fit A blank STEP/STL. 18 x 18 mm 1u,
   27 x 18 mm centred 1.5u on SW21, raised homing bars on F/J (SW14 each).
   Boss OD 5.30 mm, cross span 4.25 mm, 3.10 mm total depth including a
   0.20 mm tapered entrance. Retain rounded corners and root fillet.
-- `calibration.py`: `BATCH` defines A-E, 1-5 dots = 1.225 / 1.250 / 1.270 /
-  1.300 / 1.325 mm grip width. Only calibration models have recessed dots.
-  Stock ZIP quantities 2/3/5/4/3 = 17; for 18 add one D. **No winning fit
-  is recorded.** The default C is not a fit endorsement. Check physical
-  retention, powder removal and thin walls with the actual print service.
-- `sets.py`: one folder per fit, two ZIPs per folder. Blank = 3 models,
+- The builder confirmed the one-dot sample fits. Use only **A, 1.225 mm**
+  (`SLOT` in `pebble.py`). `calibration.py` reproduces that sample for
+  retesting if the print process changes. Only the sample has a dot.
+- `sets.py`: two production ZIPs in `sets/A-1dot-1.225mm`. Blank = 3 models,
   order 38/2/2. QWERTY = 42 files, one each. Only A-Z and five paired
   punctuation caps are engraved; modifiers and thumbs blank. Letters and Shift
   symbols are upper left with a 2.4 mm left inset. Base punctuation sits
   1.5 mm below the horizontal midline, centred under its Shift glyph.
   Recesses have solid floors at Z=4.90 mm, not raised or shine-through.
-  Do not scale the whole part to tune fit. Preserve the existing dotted tests.
+  Do not scale the whole part to tune fit.
+- After changing the individual models or archives, run `python -B assets/batches.py`
+  with CadQuery and trimesh to rebuild the 8 mm print ZIP, both 12-collar
+  STLs and `B2-MJF-47caps-24collars.stl`. The latter excludes plates: check
+  71 loose watertight shells, 4 mm spacing, 42 QWERTY + 3/1/1 blank spares
+  and 12 collars per height. The alternative `-4plates.stl` adds two identical
+  tops and two identical bases above those parts (75 shells, 4 mm vertical gaps).
+  Confirm the vendor accepts loose parts.
 - Validate ZIP integrity, read STEP files back as one valid solid apiece,
   section at Z=1 mm for slot width and Z=3.75 mm for absence of ID dots.
   Check F/J bars, 31 engraved and 11 blank positions per QWERTY set.
   The paired symbols and thin socket walls may be below general MJF feature
   guidelines; verify printed samples, not just CAD.
 - `assets/keycaps/sets/preview.png` and `individual.png` show the shared
-  exterior across sizes. Light recesses illustrate optional contrasting fill.
+  exterior of the sets. Light recesses illustrate optional contrasting fill.
   `assets/render/keyboard.html` embeds simplified blank meshes, not CAD.
   In a local WebGL browser, `#photo0`, `#photo2`, `#photo4` show assembled,
   exploded and underside respectively. `materials.html` needs its adjacent

@@ -6,7 +6,7 @@ import cadquery as cq
 
 
 OUT = Path(__file__).resolve().parent
-SLOT = 1.27  # Tune only this width for printer/material fit, not the whole cap.
+SLOT = 1.225  # Fit A, confirmed with the one-dot test cap.
 
 
 def socket(slot):
@@ -24,7 +24,7 @@ def socket(slot):
     return grip.union(guide)
 
 
-def keycap(width, homing=False, *, slot=SLOT):
+def keycap(width, homing=False):
     # The socket roof seats 0.5 mm below the underside of the touch surface.
     body = (cq.Workplane("XY", origin=(0, 0, 3.6))
             .box(width, 18, 2.4, centered=(True, True, False))
@@ -38,7 +38,7 @@ def keycap(width, homing=False, *, slot=SLOT):
     boss = cq.Workplane("XY").circle(2.65).extrude(3.6).edges("<Z").chamfer(0.04)
     root = cq.selectors.BoxSelector((-3, -3, 3.59), (3, 3, 3.61))
     body = body.union(boss).edges(root).fillet(0.30)
-    body = body.cut(socket(slot))
+    body = body.cut(socket(SLOT))
     if homing:
         bar = (cq.Workplane("XY", origin=(0, -5.45, 4.75))
                .slot2D(5, 0.95).extrude(0.70).edges(">Z").fillet(0.35))

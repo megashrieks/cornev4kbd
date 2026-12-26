@@ -19,16 +19,44 @@ Download the repo and open the HTML files locally in a WebGL browser.
 The full viewer shows black [Pebble keycaps](assets/keycaps/pebble.png): 38 standard,
 two homing keys and two 1.5u thumbs. Select **Mounts** to see the support collars in gold.
 
+## Single-file MJF order (both standoff heights)
+
+Upload **one** MJF file, quantity **1**, in mm at 100% scale. Both replace
+the separate keycap and collar orders below.
+
+| MJF batch | Plates to order separately |
+| --- | --- |
+| [75 parts: caps, collars and all four plates](assets/B2-MJF-47caps-24collars-4plates.stl) | None |
+| [71 parts: caps and collars](assets/B2-MJF-47caps-24collars.stl) | Two top and two bottom plates |
+
+The 75-part file stacks two 1.2 mm tops and two 1.6 mm bases above the caps.
+Keep the layers separate; do not drop all parts to the bed. Confirm the
+supplier can keep the thin plates flat. Flip one top and base for the right hand.
+
+| Parts in the file | Installed | Spares or alternatives |
+| --- | ---: | --- |
+| 47 one-dot fit keycaps | 42 QWERTY | 3 blank 1u, 1 blank homing, 1 blank thumb |
+| 12 tall collars (5.1 mm) | 10 for 8 mm posts | 2 spare |
+| 12 short collars (3.1 mm) | 10 for 6 mm posts | 2 spare |
+
+Expect **75 or 71 separate shells**, not a single connected object. The parts
+are spaced 4 mm apart without tabs. Confirm the shop accepts loose parts,
+will recover all 24 small collars and will clear powder from the sockets
+and legends. Do not merge shells or resize to fit. Use the test cap's
+material and finish for the whole batch. If the shop requires separate
+files, use the individual models below instead.
+
 ## Pebble keycaps
 
 ![Blank and QWERTY Pebble sets with paired punctuation](assets/keycaps/sets/preview.png)
 
-[Calibration pack](assets/pebble-17-step.zip) |
+[Blank STEP set](assets/keycaps/sets/A-1dot-1.225mm/A-1dot-1.225mm-blank.zip) |
+[QWERTY STEP set](assets/keycaps/sets/A-1dot-1.225mm/A-1dot-1.225mm-qwerty.zip) |
 [Inspect each keycap](assets/keycaps/sets/individual.png) |
-[Choose a socket size and order a set](assets/keycaps/sets/README.md)
+[Ordering guide](assets/keycaps/sets/README.md)
 
-Choose one ZIP matching your best-fitting calibration cap. The dot count in
-the filename identifies the socket width; the finished caps have no ID dots.
+Both sets use the **1.225 mm slot** that fit in the one-dot test.
+Finished caps have no ID dots. For individual orders, choose one ZIP for both halves.
 For blank sets, order the quantities in the filenames (38 + 2 + 2).
 For QWERTY, order one of each of the 42 files. Only A-Z and the five punctuation
 keys are engraved. Letters stay at the top left. On punctuation keys,
@@ -48,20 +76,21 @@ over it **below the PCB** to support the board. You need both parts.
 | Female-to-female hex standoffs | 10 x M2 x 8 mm | 10 x M2 x 6 mm |
 | Printed collars (5 per half) | 10 x 5.1 mm tall | 10 x 3.1 mm tall |
 | Single collar to order | [STEP](assets/supports/collar-for-8mm.step) / [STL](assets/supports/collar-for-8mm.stl) | [STEP](assets/supports/collar-for-6mm.step) / [STL](assets/supports/collar-for-6mm.stl) |
+| Collar-only batch (10 + 2 spares) | [12 tall collars](assets/supports/collars-for-8mm-12pcs.stl) | [12 short collars](assets/supports/collars-for-6mm-12pcs.stl) |
 | Nominal gap below PCB | 5.1 mm | 3.1 mm |
 | Outside plate to outside plate, excluding screws and feet | 10.8 mm | 8.8 mm |
 | Power | One protected cell per half after fit checks | USB power to each half; no cell below PCB |
 
 ### 8 mm: battery build
 
-Use the [8 mm print pack](assets/B2-printable-8mm.zip) in section 2 or
-order ten single 8 mm collars, not both. Follow sections 1-7 on USB first.
+Use the tall collars from the combined order or the
+[8 mm print pack](assets/B2-printable-8mm.zip), not both. Follow sections 1-7 on USB first.
 Before buying cells, check the available space with a dummy as described in
 section 8. The 5.1 mm gap is **not** the maximum battery thickness.
 
 ### 6 mm: slim USB build
 
-Use the same plates, but **skip the collar batch in the ZIP**. Order ten
+Use the same plates, but **skip the collar batch in the ZIP**. Fit ten
 [3.1 mm collars](assets/supports/collar-for-6mm.step) instead. Follow
 sections 1-7. Before tightening the base, check clearance under the sockets,
 diodes, header pins and solder joints. If anything touches, stop; do not
@@ -70,7 +99,7 @@ force the base closed. Fit feet taller than the bottom screw heads.
 Skip section 8. Power both halves via USB; the halves still communicate
 wirelessly. No alternate battery location has been verified for this build.
 
-**Trying both heights?** Order ten collars of each height. Disconnect power
+**Trying both heights?** Keep the two collar heights separate. Disconnect power
 and remove any under-board battery before switching to 6 mm. Swap all ten
 posts and collars together, reuse the screws and repeat the dry-fit checks.
 
@@ -96,12 +125,11 @@ Use millimeters, 100% scale and nonconductive plastic. Lay the plates flat.
 | --- | ---: | --- |
 | `top-print-2.stl` | 2 | Two 1.2 mm switch plates |
 | `bottom-print-2.stl` | 2 | Two 1.6 mm bases |
-| `collars-for-8mm-10pcs-print-1.stl` | 1 for 8 mm only | Ten separate 5.1 mm tall collars, five per half |
+| `collars-for-8mm-12pcs-print-1.stl` | 1 for 8 mm only, unless already ordered | Twelve 5.1 mm collars, five per half plus two spares |
 
-**Print the collar batch once, not ten times.** If ordering from a service
-that requires one part per file, use the [single collar](assets/supports/collar-for-8mm.stl)
-with quantity 10 instead. The [batch STL](assets/supports/collars-for-8mm-10pcs.stl)
-is also available separately.
+**Skip the entire print pack for the 75-part batch, or just the collars for the 71-part batch.** For a service
+that requires one part per file, use the matching single collar above
+with quantity 10 (or 12 with spares).
 
 Alternatively, order two each of the unplated FR4 [top](assets/gerbers/B2-top-1.2mm.zip)
 and [bottom](assets/gerbers/B2-bottom-1.6mm.zip) profiles, or use the

@@ -1,28 +1,24 @@
 # Pebble keycaps for Corne B2
 
-**One keyboard = 42 caps. Choose one size and one ZIP, not all ten.**
+**One keyboard = 42 caps.** For QWERTY with five blank spares and both
+collar heights, order the [71-part MJF STL](../../B2-MJF-47caps-24collars.stl)
+or the [75-part version with all four plates](../../B2-MJF-47caps-24collars-4plates.stl)
+once instead of these ZIPs. See the [build guide](../../../README.md) for contents.
+
+For individual orders, choose either the blank or the QWERTY ZIP.
 Both halves use the same socket fit. Each ZIP contains individual STEP files
 in millimetres, not a single assembled keyboard.
 
-## 1. Match your test cap
+## 1. Choose the legends
 
-Count the recessed dots on the **underside of a calibration cap** that seats
-fully, stays on without excessive wobble and returns freely after every press.
-Check several switches. Do not force a tight cap. The dots identify the width
-of the MX cross slot, not the keycap width or order quantity.
+[Blank ZIP](A-1dot-1.225mm/A-1dot-1.225mm-blank.zip) |
+[Engraved QWERTY ZIP](A-1dot-1.225mm/A-1dot-1.225mm-qwerty.zip)
 
-| Test cap | Folder | Slot width | Plain | Engraved |
-|---|---|---:|---|---|
-| 1 dot | [A](A-1dot-1.225mm/) | 1.225 mm | [Blank](A-1dot-1.225mm/A-1dot-1.225mm-blank.zip) | [QWERTY](A-1dot-1.225mm/A-1dot-1.225mm-qwerty.zip) |
-| 2 dots | [B](B-2dot-1.250mm/) | 1.250 mm | [Blank](B-2dot-1.250mm/B-2dot-1.250mm-blank.zip) | [QWERTY](B-2dot-1.250mm/B-2dot-1.250mm-qwerty.zip) |
-| 3 dots | [C](C-3dot-1.270mm/) | 1.270 mm | [Blank](C-3dot-1.270mm/C-3dot-1.270mm-blank.zip) | [QWERTY](C-3dot-1.270mm/C-3dot-1.270mm-qwerty.zip) |
-| 4 dots | [D](D-4dot-1.300mm/) | 1.300 mm | [Blank](D-4dot-1.300mm/D-4dot-1.300mm-blank.zip) | [QWERTY](D-4dot-1.300mm/D-4dot-1.300mm-qwerty.zip) |
-| 5 dots | [E](E-5dot-1.325mm/) | 1.325 mm | [Blank](E-5dot-1.325mm/E-5dot-1.325mm-blank.zip) | [QWERTY](E-5dot-1.325mm/E-5dot-1.325mm-qwerty.zip) |
-
-Example: if the cap with four dots fits best, use **D, 1.300 mm**.
-Finished caps have **no calibration dots**. Keep different sizes labelled.
-If you haven't tested a fit, use the [calibration pack](../../pebble-17-step.zip)
-first. Printed dimensions can vary by printer, orientation and finish.
+Both use **fit A (1.225 mm MX cross slot)**. Only the successful
+[one-dot test cap](../calibration/A-1.225mm-qty2.step) has an underside dot.
+It is not part of the 42-cap order. If changing supplier, material or finish,
+retest the sample on several switches. Check that it seats without force,
+stays on and returns freely.
 
 ## 2. Set quantities
 

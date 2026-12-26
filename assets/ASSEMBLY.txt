@@ -10,6 +10,11 @@ illustration is render/choc-v2.png. Download both, not the GitHub HTML preview.
 Models are for assembly orientation, not proof of clip fit or clearances.
 
 ORDER FOR ONE 42-KEY KEYBOARD
+  Optional: order B2-MJF-47caps-24collars.stl once INSTEAD of separate
+  keycaps and collars. Includes 42 QWERTY + 5 blank spares and 12 collars
+  of EACH height. Confirm all 71 loose parts will be supplied. No plates.
+  OR use B2-MJF-47caps-24collars-4plates.stl once for those same 71 parts
+  plus two tops and two bases. Skip all separate plate orders in this case.
   2 x gerbers/B2-pcb-1.6mm.zip: identical bare 2-layer FR4 boards, 1.6 mm,
       1 oz, both masks and silks, flat ENIG preferred, tent vias both sides.
   2 x gerbers/B2-bottom-1.6mm.zip: identical unplated FR4 base plates.
@@ -22,7 +27,8 @@ ORDER FOR ONE 42-KEY KEYBOARD
       8 mm battery build: supports/collar-for-8mm.stl (5.1 mm high).
       6 mm USB build: supports/collar-for-6mm.stl (3.1 mm high).
       Both: STEP also available. 5.0 ID, 6.0 OD, wall 0.5 mm.
-      The collar batch in B2-printable-8mm.zip is for 8 mm posts only.
+      supports/collars-for-8mm-12pcs.stl or collars-for-6mm-12pcs.stl
+      includes two spares. B2-printable-8mm.zip has the 8 mm batch only.
 
 Use mm, 100% scale. Use nonconductive, non-carbon-filled material. Confirm
 that the process can hold the 1.2 mm deck flat and resolve the 0.5 mm

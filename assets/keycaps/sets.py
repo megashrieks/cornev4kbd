@@ -6,8 +6,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 import cadquery as cq
 
-from calibration import BATCH
-from pebble import OUT, keycap
+from pebble import OUT, SLOT, keycap
 
 
 ROWS = [
@@ -58,13 +57,9 @@ def legends(blanks):
 
 
 if __name__ == "__main__":
-    folder = OUT / "sets"
-    folder.mkdir(exist_ok=True)
-    for dots, (label, slot, _) in enumerate(BATCH, 1):
-        prefix = f"{label}-{dots}dot-{slot:.3f}mm"
-        size = folder / prefix
-        size.mkdir(exist_ok=True)
-        blanks = [keycap(18, slot=slot), keycap(18, True, slot=slot), keycap(27, slot=slot)]
-        export(zip(BLANKS, blanks), size / f"{prefix}-blank.zip")
-        export(legends(blanks), size / f"{prefix}-qwerty.zip")
-        print(prefix, flush=True)
+    prefix = f"A-1dot-{SLOT:.3f}mm"
+    folder = OUT / "sets" / prefix
+    folder.mkdir(parents=True, exist_ok=True)
+    blanks = [keycap(18), keycap(18, True), keycap(27)]
+    export(zip(BLANKS, blanks), folder / f"{prefix}-blank.zip")
+    export(legends(blanks), folder / f"{prefix}-qwerty.zip")
